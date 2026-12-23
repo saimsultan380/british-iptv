@@ -17,23 +17,33 @@ const RED = "#D72C2C";
 const steps = [
   {
     step: "01",
-    title: "Step 1 – Choose Your IPTV Subscription",
-    desc: "Select the subscription plan that best matches your entertainment needs and viewing preferences.",
+    title: "Step 1: Choose Your IPTV Subscription",
+    desc: "Compare the available 1, 3, 6 and 12-month packages. Select the duration that suits your budget and viewing requirements. The 12-month plan provides the lowest monthly equivalent.",
   },
   {
     step: "02",
-    title: "Step 2 – Receive Access Information",
-    desc: "Once your subscription is activated, setup information is provided to help you get started quickly.",
+    title: "Step 2: Place Your Subscription Order",
+    desc: "Select your preferred package and contact Brit IPTV through the available ordering channel. Confirm the total price, payment instructions, and IPTV subscription conditions before completing your purchase.",
   },
   {
     step: "03",
-    title: "Step 3 – Install Your Preferred IPTV Application",
-    desc: "Use a compatible IPTV application on your preferred device and follow the setup instructions.",
+    title: "Step 3: Receive Your IPTV Login Details",
+    desc: "Follow the account delivery instructions after your order is confirmed. Depending on the supported setup method, you will receive Xtream Codes credentials or an M3U playlist URL.",
   },
   {
     step: "04",
-    title: "Step 4 – Start Watching",
-    desc: "After setup is complete, you can begin exploring live channels, sports coverage, movies, TV series, and entertainment content.",
+    title: "Step 4: Download a Compatible IPTV Player",
+    desc: "Install an IPTV application that works with your device. For example, you can choose TiviMate on supported Android TV devices or VLC Media Player on a computer.",
+  },
+  {
+    step: "05",
+    title: "Step 5: Connect Your Subscription",
+    desc: "Open the application and enter your supplied server URL, username and password or M3U playlist URL. Save the details and allow the application to load your available content.",
+  },
+  {
+    step: "06",
+    title: "Step 6: Start Watching Available Content",
+    desc: "Once your playlist loads successfully, browse the available live channels, sports, movies, and TV series. Visit the IPTV Installation Guide for device-specific steps.",
   },
 ];
 
@@ -65,7 +75,8 @@ export default function IPTVSetupGuideSection() {
             className="text-[28px] sm:text-4xl lg:text-[44px] font-extrabold tracking-tight leading-[1.12] mb-5"
             style={{ color: NAVY }}
           >
-            IPTV Setup Guide – <span style={{ color: RED }}>Start Streaming in Minutes</span>
+            How to Buy and Activate Your{" "}
+            <span style={{ color: RED }}>IPTV UK Subscription</span>
           </h2>
 
           {/* Red line */}
@@ -76,10 +87,8 @@ export default function IPTVSetupGuideSection() {
 
           <div className="space-y-4 text-[#343341] text-[13.5px] sm:text-[15px] leading-relaxed mb-10 max-w-2xl">
             <p>
-              Many people assume IPTV requires technical knowledge. In reality, modern IPTV services are designed to be accessible for both beginners and experienced users.
-            </p>
-            <p>
-              The setup process is straightforward and can often be completed within minutes.
+              Getting started with Brit IPTV involves choosing a package,
+              completing your order and configuring a compatible IPTV player.
             </p>
           </div>
 

@@ -30,50 +30,53 @@ export default function FinalCTASection() {
             className="text-[24px] sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-5 sm:mb-6 max-w-3xl"
             style={{ color: NAVY }}
           >
-            Start Your <span style={{ color: RED }}>IPTV UK</span> Experience
-            Today
+            Make the Switch to <span style={{ color: RED }}>British IPTV</span> and Choose Your IPTV Subscription Today
           </h2>
 
           <div className="space-y-3 sm:space-y-4 text-[#343341] text-[13px] sm:text-[16px] leading-relaxed max-w-2xl mb-7 sm:mb-9">
             <p>
-              Finding the right IPTV UK service is about more than simply
-              accessing channels. Modern viewers want convenience, flexibility,
-              reliability, and a viewing experience that fits their lifestyle.
+              Enjoy convenient UK IPTV streaming with flexible subscription
+              packages, compatible devices and a 24-hour free trial. Choose your
+              preferred plan, explore the service and get started with your
+              British IPTV subscription today.
             </p>
-            <p>
-              Whether you enjoy live sports, movies, television series, news
-              coverage, documentaries, or family entertainment, IPTV provides a
-              modern way to access content from compatible devices wherever you
-              choose to watch.
-            </p>
-            <p>
-              With simple setup, broad device compatibility, flexible viewing
-              options, and a 24-hour free trial, getting started has never been
-              easier.
-            </p>
+            <ul className="inline-grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-left text-[13px] sm:text-[14px] font-medium pt-2">
+              {[
+                "Explore affordable subscription plans.",
+                "Enjoy HD and 4K content where available.",
+                "Stream on compatible devices.",
+                "Get help with setup and activation.",
+              ].map((item) => (
+                <li key={item} className="flex items-center gap-2">
+                  <span
+                    className="h-1.5 w-1.5 flex-shrink-0 rounded-full"
+                    style={{ backgroundColor: RED }}
+                  />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
           </div>
 
           <div className="flex flex-row flex-wrap items-center justify-center gap-3">
             <motion.a
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.97 }}
-              href="/contact/"
+              href="/subscription-plans/"
               className="inline-flex h-12 items-center justify-center rounded-xl px-7 sm:px-9 text-[13px] sm:text-sm font-bold text-white shadow-[0_10px_28px_rgba(215,44,44,0.28)] transition-shadow hover:shadow-[0_14px_36px_rgba(215,44,44,0.38)] whitespace-nowrap"
               style={{ backgroundColor: RED }}
             >
-              Get Started Today →
+              View British IPTV Subscription Plans →
             </motion.a>
             <motion.a
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.97 }}
-              href={`https://wa.me/${phoneNumber}?text=${encodeURIComponent("Hi, I want to know more about IPTV UK")}`}
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/contact/"
               className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-zinc-200 bg-white px-7 sm:px-9 text-[13px] sm:text-sm font-bold transition-colors hover:bg-zinc-50 whitespace-nowrap"
               style={{ color: NAVY }}
             >
               <MessageCircle className="h-4 w-4 text-green-500" />
-              Contact Us on WhatsApp
+              Get IPTV UK Free Trial
             </motion.a>
           </div>
         </div>

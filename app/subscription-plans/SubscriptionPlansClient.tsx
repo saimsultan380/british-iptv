@@ -55,9 +55,8 @@ export default function SubscriptionPlansClient() {
                 className="text-[30px] sm:text-4xl lg:text-[44px] font-extrabold tracking-tight leading-[1.12]"
                 style={{ color: NAVY }}
               >
-                IPTV Subscription{" "}
-                <span style={{ color: RED }}>UK</span> &ndash; Flexible Plans
-                for Live TV, Sports, Movies &amp; Series
+                <span style={{ color: RED }}>British IPTV</span> Subscription -
+                Buy UK IPTV Subscription From the Best IPTV Provider UK
               </SkewedTextReveal>
 
               <motion.div
@@ -67,28 +66,25 @@ export default function SubscriptionPlansClient() {
                 className="mt-4 sm:mt-5 space-y-3 sm:space-y-4 text-[#343341] text-[13px] sm:text-[15px] leading-relaxed max-w-2xl"
               >
                 <p>
-                  Looking for the best IPTV Subscription UK service for live
-                  television, sports, movies, and premium entertainment? Our IPTV
-                  platform is designed for viewers who want a reliable, flexible,
-                  and modern streaming experience without the limitations of
-                  traditional television.
+                  Brit IPTV offers flexible British IPTV subscription packages
+                  for viewers who want access to live TV channels, sports,
+                  entertainment, movies, and TV series through compatible
+                  streaming devices. Choose from four subscription options,
+                  starting at £15, and select a package that matches your
+                  viewing preferences and budget.
                 </p>
                 <p>
-                  With access to live channels, sports coverage, on-demand
-                  movies, TV series, and entertainment content, our IPTV
-                  Subscription UK service provides everything you need in one
-                  place. Whether you enjoy football, motorsports, combat sports,
-                  documentaries, family entertainment, or international channels,
-                  you can access your favorite content from compatible devices at
-                  home or while traveling.
+                  Our IPTV UK subscription plans include access to available HD
+                  and 4K content, compatibility with popular streaming devices,
+                  and customer support. Whether you need a short-term package or
+                  a longer subscription, you can choose between 1, 3, 6 and
+                  12-month options.
                 </p>
                 <p>
-                  Unlike conventional television services, IPTV allows viewers to
-                  stream content through internet-connected devices, providing
-                  greater flexibility and a more convenient viewing experience.
-                  From Smart TVs and Fire TV Stick devices to Android TV, Apple
-                  TV, smartphones, tablets, Windows PCs, and Mac computers, IPTV
-                  makes entertainment more accessible than ever.
+                  The 12-month British IPTV package offers the lowest monthly
+                  equivalent at just £5.83, making it the most cost-effective
+                  choice for customers who prefer longer access without
+                  purchasing a new monthly package.
                 </p>
               </motion.div>
 
@@ -99,32 +95,6 @@ export default function SubscriptionPlansClient() {
                 transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1], delay: 0.3 }}
                 className="hidden lg:flex flex-wrap items-center gap-4 mt-8"
               >
-                <motion.a
-                  whileHover={{ scale: 1.02 }}
-                  whileTap={{ scale: 0.98 }}
-                  href="/contact/"
-                  className="group inline-flex items-center gap-3 rounded-xl border border-zinc-200 bg-white px-4 py-3 shadow-[0_4px_20px_rgba(11,30,92,0.06)] hover:shadow-[0_8px_28px_rgba(11,30,92,0.12)] transition-shadow"
-                >
-                  <span
-                    className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full"
-                    style={{ backgroundColor: NAVY }}
-                  >
-                    <Play className="h-4 w-4 text-white" fill="currentColor" />
-                  </span>
-                  <span
-                    className="text-left text-[13px] font-bold leading-tight"
-                    style={{ color: NAVY }}
-                  >
-                    Start Your IPTV
-                    <br />
-                    Subscription Free Trial
-                  </span>
-                  <ArrowRight
-                    className="h-4 w-4 ml-2 transition-transform group-hover:translate-x-1"
-                    style={{ color: RED }}
-                  />
-                </motion.a>
-
                 <motion.a
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.98 }}
@@ -141,9 +111,9 @@ export default function SubscriptionPlansClient() {
                     className="text-left text-[13px] font-bold leading-tight"
                     style={{ color: NAVY }}
                   >
-                    Start Your IPTV
+                    View British
                     <br />
-                    Subscription Today
+                    IPTV Plans
                   </span>
                   <ArrowRight
                     className="h-4 w-4 ml-2 transition-transform group-hover:translate-x-1"
@@ -154,9 +124,33 @@ export default function SubscriptionPlansClient() {
                 <motion.a
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.98 }}
-                  href={`https://wa.me/${phoneNumber}?text=${encodeURIComponent("Hi, I want to subscribe to IPTV Subscription UK now")}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="/contact/"
+                  className="group inline-flex items-center gap-3 rounded-xl border border-zinc-200 bg-white px-4 py-3 shadow-[0_4px_20px_rgba(11,30,92,0.06)] hover:shadow-[0_8px_28px_rgba(11,30,92,0.12)] transition-shadow"
+                >
+                  <span
+                    className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full"
+                    style={{ backgroundColor: NAVY }}
+                  >
+                    <Play className="h-4 w-4 text-white" fill="currentColor" />
+                  </span>
+                  <span
+                    className="text-left text-[13px] font-bold leading-tight"
+                    style={{ color: NAVY }}
+                  >
+                    Get Instant Free
+                    <br />
+                    Trial IPTV
+                  </span>
+                  <ArrowRight
+                    className="h-4 w-4 ml-2 transition-transform group-hover:translate-x-1"
+                    style={{ color: RED }}
+                  />
+                </motion.a>
+
+                <motion.a
+                  whileHover={{ scale: 1.02 }}
+                  whileTap={{ scale: 0.98 }}
+                  href="/installation-guide/"
                   className="group inline-flex items-center gap-3 rounded-xl border border-zinc-200 bg-white px-4 py-3 shadow-[0_4px_20px_rgba(11,30,92,0.06)] hover:shadow-[0_8px_28px_rgba(11,30,92,0.12)] transition-shadow"
                 >
                   <span
@@ -169,9 +163,9 @@ export default function SubscriptionPlansClient() {
                     className="text-left text-[13px] font-bold leading-tight"
                     style={{ color: NAVY }}
                   >
-                    Get Instant
+                    UK IPTV
                     <br />
-                    Access Now
+                    Setup Guide
                   </span>
                   <ArrowRight
                     className="h-4 w-4 ml-2 transition-transform group-hover:translate-x-1"

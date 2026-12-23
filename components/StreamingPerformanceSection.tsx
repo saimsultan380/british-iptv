@@ -39,7 +39,7 @@ export default function StreamingPerformanceSection() {
             className="text-[12px] font-bold tracking-[0.2em] uppercase"
             style={{ color: RED }}
           >
-            IPTV UK
+            5 Easy Steps
           </span>
           <div className="mt-2 h-1 w-10 rounded-full" style={{ backgroundColor: RED }} />
 
@@ -47,18 +47,16 @@ export default function StreamingPerformanceSection() {
             className="mt-4 text-[28px] sm:text-4xl lg:text-[40px] font-extrabold tracking-tight leading-[1.12]"
             style={{ color: NAVY }}
           >
-            Reliable IPTV Streaming{" "}
-            <span style={{ color: RED }}>Designed for Modern Viewers</span>
+            How to Buy Your British IPTV Subscription{" "}
+            <span style={{ color: RED }}>in 5 Easy Steps</span>
           </h2>
 
           <div className="mt-4 space-y-4 text-[#343341] text-[13px] sm:text-[14px] leading-relaxed">
             <p>
-              Streaming quality is one of the most important factors when selecting
-              an IPTV subscription. Viewers want fast access to channels, smooth
-              playback, and an enjoyable entertainment experience.
-            </p>
-            <p>
-              Our IPTV platform is designed to prioritize performance and convenience.
+              Purchasing your UK IPTV subscription is simple and convenient with
+              Brit IPTV. Choose your preferred package, complete your order and
+              receive your login details to start streaming on a compatible
+              device.
             </p>
           </div>
 
@@ -78,20 +76,26 @@ export default function StreamingPerformanceSection() {
           </div>
 
           {/* CTA */}
-          <div className="mt-7 flex flex-col items-start gap-3">
+          <div className="mt-7 flex flex-wrap items-center gap-3">
+            <motion.a
+              whileHover={{ scale: 1.02 }}
+              whileTap={{ scale: 0.98 }}
+              href="#comparison"
+              className="group inline-flex h-12 items-center justify-center gap-2 rounded-xl px-6 text-sm font-bold text-white shadow-[0_10px_28px_rgba(215,44,44,0.28)] transition-shadow hover:shadow-[0_14px_36px_rgba(215,44,44,0.38)]"
+              style={{ backgroundColor: RED }}
+            >
+              Choose an IPTV Subscription Plan
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+            </motion.a>
             <motion.a
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
               href="/contact/"
-              className="group inline-flex h-12 items-center justify-center gap-2 rounded-xl px-6 text-sm font-bold text-white shadow-[0_10px_28px_rgba(215,44,44,0.28)] transition-shadow hover:shadow-[0_14px_36px_rgba(215,44,44,0.38)]"
-              style={{ backgroundColor: RED }}
+              className="inline-flex h-12 items-center justify-center rounded-xl border border-zinc-200 bg-white px-5 text-sm font-bold transition-colors hover:bg-zinc-50"
+              style={{ color: NAVY }}
             >
-              Experience a Better IPTV Subscription
-              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+              Request a 24-Hour Free Trial
             </motion.a>
-            <p className="text-[#343341] text-xs sm:text-sm font-medium">
-              Enjoy entertainment designed around convenience, flexibility, and quality.
-            </p>
           </div>
         </motion.div>
 
@@ -106,7 +110,7 @@ export default function StreamingPerformanceSection() {
           <div className="relative w-full max-w-[300px] lg:max-w-[360px] aspect-[1024/819]">
             <Image
               src={GAUGE_IMG}
-              alt="Reliable IPTV UK Streaming Performance"
+              alt="How to Buy Your British IPTV Subscription in 5 Easy Steps"
               fill
               className="object-contain"
               sizes="(max-width: 1024px) 300px, 360px"
@@ -114,68 +118,51 @@ export default function StreamingPerformanceSection() {
           </div>
         </motion.div>
 
-        {/* Right: feature list */}
+        {/* Right: 5 steps list */}
         <div className="lg:col-span-5 order-3 space-y-5 sm:space-y-6">
           <Feature
             index={0}
-            icon={<Gauge className="h-5 w-5" style={{ color: NAVY }} />}
-            title="Fast Channel Access"
+            icon={<span className="text-[14px] font-extrabold" style={{ color: NAVY }}>1</span>}
+            title="Choose Your IPTV Subscription Plan"
           >
-            Quick access helps users move between channels and entertainment
-            categories more efficiently.
+            Explore the available 1, 3, 6 and 12-month packages and select the
+            option that suits your budget.
           </Feature>
 
           <Feature
             index={1}
-            icon={<ShieldCheck className="h-5 w-5" style={{ color: NAVY }} />}
-            title="Stable Streaming Performance"
+            icon={<span className="text-[14px] font-extrabold" style={{ color: NAVY }}>2</span>}
+            title="Contact Our Team to Place Your Order"
           >
-            Reliable streaming infrastructure helps improve consistency and
-            overall viewing quality.
+            Get in touch through WhatsApp or the available contact channel to
+            confirm your selected UK IPTV subscription.
           </Feature>
 
           <Feature
             index={2}
-            icon={
-              <span className="text-[13px] font-extrabold" style={{ color: NAVY }}>
-                4K
-              </span>
-            }
-            title="HD, Full HD & 4K Streaming"
+            icon={<span className="text-[14px] font-extrabold" style={{ color: NAVY }}>3</span>}
+            title="Complete Your Payment"
           >
-            <p>
-              Modern viewers increasingly expect high-quality video experiences.
-              Where available, content can be enjoyed in:
-            </p>
-            <div className="mt-2.5 flex flex-wrap gap-2">
-              {["HD", "Full HD", "4K UHD"].map((p) => (
-                <span
-                  key={p}
-                  className="inline-flex items-center rounded-md border border-zinc-200 bg-white px-2.5 py-1 text-[11px] font-bold"
-                  style={{ color: NAVY }}
-                >
-                  {p}
-                </span>
-              ))}
-            </div>
+            Follow the provided payment instructions to confirm your IPTV
+            subscription order.
           </Feature>
 
           <Feature
             index={3}
-            icon={<Tv className="h-5 w-5" style={{ color: NAVY }} />}
-            title="IPTV EPG & Content Navigation"
+            icon={<span className="text-[14px] font-extrabold" style={{ color: NAVY }}>4</span>}
+            title="Receive Your IPTV Login Details"
           >
-            An Electronic Program Guide helps viewers organize their entertainment
-            experience and find content more efficiently.
+            Receive your subscription credentials and setup instructions after
+            your order has been confirmed.
           </Feature>
 
           <Feature
             index={4}
-            icon={<Clock className="h-5 w-5" style={{ color: NAVY }} />}
-            title="IPTV Catch-Up Features"
+            icon={<span className="text-[14px] font-extrabold" style={{ color: NAVY }}>5</span>}
+            title="Install an IPTV Player and Start Streaming"
           >
-            Catch-up functionality helps users stay connected to previously aired
-            content when available.
+            Open a compatible IPTV player on your Firestick, Smart TV, Android
+            TV or other supported device and enter your login details.
           </Feature>
         </div>
       </div>

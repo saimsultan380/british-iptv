@@ -107,16 +107,20 @@ function BeforeYouStartIntro() {
             className="text-[20px] sm:text-[24px] font-extrabold leading-tight"
             style={{ color: NAVY }}
           >
-            Before You Start Your UK IPTV Installation
+            How to Install IPTV UK: Step-by-Step IPTV British Setup Guide
           </h2>
         </div>
       </div>
 
+      <p className="text-[#343341] text-[13px] sm:text-[13.5px] leading-relaxed mb-4">
+        Before you start your IPTV app installation UK process, make sure you
+        have an active subscription, a stable internet connection and a
+        compatible IPTV player.
+      </p>
       <p className="text-[#343341] text-[13px] sm:text-[13.5px] leading-relaxed mb-6">
-        Before beginning the IPTV installation process, make sure you have
-        everything required for a successful setup. Having the correct
-        information ready will help you complete the installation more quickly
-        and avoid unnecessary delays.
+        Your Brit IPTV login details will depend on the setup method you
+        receive. Most IPTV players support either Xtream Codes login or an M3U
+        playlist URL.
       </p>
 
       <div className="mb-6">
@@ -129,18 +133,18 @@ function BeforeYouStartIntro() {
           </div>
           <div>
             <h3 className="text-[14px] font-extrabold" style={{ color: NAVY }}>
-              What You Will Need
+              What Do You Need Before Installing IPTV UK?
             </h3>
             <p className="text-[#343341] text-[12px]">
-              Before installing IPTV UK, please ensure you have:
+              Prepare the following before starting your IPTV installation:
             </p>
           </div>
         </div>
 
         <ul className="space-y-2.5 ml-1">
           {requirements.map((req) => (
-            <li key={req} className="flex items-center gap-2.5">
-              <CheckCircle2 className="h-4 w-4 flex-shrink-0" style={{ color: RED }} />
+            <li key={req} className="flex items-start gap-2.5">
+              <CheckCircle2 className="h-4 w-4 flex-shrink-0 mt-0.5" style={{ color: RED }} />
               <span className="text-zinc-700 text-[12.5px] sm:text-[13px] leading-snug">
                 {req}
               </span>
@@ -152,10 +156,8 @@ function BeforeYouStartIntro() {
       <div className="flex items-start gap-3 rounded-xl border border-zinc-200 bg-zinc-50/80 px-4 py-3.5 text-[12px] sm:text-[12.5px] text-[#343341] leading-relaxed">
         <Info className="h-4 w-4 flex-shrink-0 mt-0.5 text-zinc-400" />
         <p>
-          Some IPTV applications may also require a Device ID, MAC Address, or
-          activation code. If your selected application requests this
-          information, simply send it to our support team and we will provide the
-          required activation details.
+          App availability may vary depending on your device model, operating
+          system and UK app store.
         </p>
       </div>
     </>
@@ -232,6 +234,13 @@ function DeviceGuidePanel({ guide }: { guide: UkDeviceGuide }) {
         </ol>
       </div>
 
+      {guide.note && (
+        <div className="mb-5 flex items-start gap-2.5 rounded-xl border border-zinc-200 bg-zinc-50/80 px-4 py-3 text-[12px] text-[#343341] leading-relaxed">
+          <Info className="h-4 w-4 flex-shrink-0 mt-0.5 text-zinc-400" />
+          <p>{guide.note}</p>
+        </div>
+      )}
+
       {guide.benefits && guide.benefits.length > 0 && (
         <div className="mb-6">
           <div className="flex items-center gap-2 mb-3">
@@ -304,10 +313,10 @@ function DeviceSelector({
             className="text-[17px] sm:text-[18px] font-extrabold"
             style={{ color: NAVY }}
           >
-            Compatible IPTV Devices
+            IPTV Supported Devices and Recommended Players
           </h3>
           <p className="text-[#343341] text-[12px]">
-            Our IPTV service supports a wide range of devices, including:
+            Select your device below to view recommended players and setup steps:
           </p>
         </div>
       </div>

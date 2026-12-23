@@ -20,14 +20,14 @@ const NAVY = "#0B1E5C";
 const RED = "#D72C2C";
 
 const planFeatures = [
-  { icon: Tv,               label: "Live TV Streaming" },
-  { icon: Trophy,           label: "Sports Channels" },
-  { icon: Film,             label: "Movies & TV Series" },
-  { icon: LayoutList,       label: "IPTV TV Guide" },
-  { icon: MonitorSmartphone,label: "Device Compatibility" },
-  { icon: Settings2,        label: "Easy Setup" },
-  { icon: Headphones,       label: "Customer Support" },
-  { icon: Zap,              label: "Instant Activation" },
+  { icon: Tv,               label: "Pay £70 for 12 Months" },
+  { icon: Trophy,           label: "Only £5.83 / Month" },
+  { icon: Film,             label: "Save £110 vs Monthly" },
+  { icon: LayoutList,       label: "No Monthly Renewals" },
+  { icon: MonitorSmartphone,label: "Live British TV & Sports" },
+  { icon: Settings2,        label: "Movies & TV Series" },
+  { icon: Headphones,       label: "Customer Support Included" },
+  { icon: Zap,              label: "HD & 4K Where Available" },
 ];
 
 export default function ChooseRightPlanSection() {
@@ -47,8 +47,8 @@ export default function ChooseRightPlanSection() {
             className="text-[26px] sm:text-[32px] lg:text-[40px] font-extrabold tracking-tight leading-[1.15] mb-3"
             style={{ color: NAVY }}
           >
-            Choose the Right{" "}
-            <span style={{ color: RED }}>IPTV Subscription</span> Plan
+            Why Choose the Annual Package or{" "}
+            <span style={{ color: RED }}>12-Month British IPTV</span> Subscription?
           </h2>
           {/* Red accent line */}
           <div
@@ -56,11 +56,10 @@ export default function ChooseRightPlanSection() {
             style={{ backgroundColor: RED }}
           />
           <p className="text-[#343341] text-[13.5px] sm:text-[15px] leading-relaxed max-w-2xl mx-auto">
-            Every viewer has different entertainment needs. Some prefer
-            short-term flexibility, while others want long-term access to their
-            favorite content. Our IPTV Subscription UK plans are designed to
-            accommodate a variety of viewing preferences while providing the
-            same commitment to quality and reliability.
+            The 12-month package is the strongest option for customers who plan
+            to use their IPTV subscription regularly. At £70 for the year, it
+            reduces the monthly equivalent to approximately £5.83 and saves £110
+            compared with purchasing twelve separate monthly packages.
           </p>
         </motion.div>
 
@@ -96,11 +95,11 @@ export default function ChooseRightPlanSection() {
                   style={{ backgroundColor: `${RED}`, color: "#fff" }}
                 >
                   <ShieldCheck className="h-3 w-3" />
-                  Standard Plan
+                  Best Value — Save £110
                 </span>
 
                 <h3 className="text-[22px] sm:text-[26px] font-extrabold leading-tight text-white mb-3">
-                  Standard IPTV<br />Subscription
+                  12-Month British<br />IPTV Subscription (£70)
                 </h3>
 
                 <div
@@ -109,9 +108,9 @@ export default function ChooseRightPlanSection() {
                 />
 
                 <p className="text-white/70 text-[13px] sm:text-[14px] leading-relaxed">
-                  Ideal for viewers who want reliable access to live television,
-                  sports, movies, and TV series through a simple and flexible
-                  streaming solution.
+                  For customers planning to use IPTV regularly, the annual
+                  subscription offers considerably better value than repeatedly
+                  purchasing the monthly option.
                 </p>
               </div>
 
@@ -123,7 +122,7 @@ export default function ChooseRightPlanSection() {
                 className="relative z-10 mt-8 inline-flex items-center justify-center gap-2.5 rounded-xl px-6 py-3.5 text-[13px] sm:text-[14px] font-bold text-white shadow-lg transition-opacity hover:opacity-90"
                 style={{ backgroundColor: RED }}
               >
-                Choose Standard IPTV Subscription
+                Buy 12-month IPTV UK Subscription
                 <ArrowRight className="h-4 w-4" />
               </motion.a>
             </div>

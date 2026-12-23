@@ -9,43 +9,36 @@ const RED = "#D72C2C";
 
 const sportsCards = [
   {
-    title: "Football Coverage for Dedicated Fans",
+    title: "Content & Picture Quality",
     description:
-      "Football remains one of the most watched sports in the United Kingdom and around the world. IPTV helps viewers stay connected to major competitions throughout the season.",
-    listLabel: "Popular football competitions include:",
+      "Make sure the service matches the channels and resolution you expect.",
+    listLabel: "Key checks:",
     items: [
-      "Premier League",
-      "UEFA Champions League",
-      "UEFA Europa League",
-      "International Football",
-      "Domestic Cup Competitions",
-      "FIFA World Cup Events",
-    ],
-    footer:
-      "Whether you follow local clubs or international tournaments, IPTV provides a flexible way to enjoy football entertainment.",
-  },
-  {
-    title: "UFC, Boxing & Combat Sports",
-    description:
-      "Combat sports continue to attract millions of viewers globally.",
-    listLabel: "Many IPTV users enjoy access to:",
-    items: [
-      "UFC Events",
-      "Boxing Matches",
-      "MMA Competitions",
-      "Championship Fights",
-      "PPV Sporting Events",
+      "Content availability: Check that the service offers the types of channels and programmes you want.",
+      "Picture quality: Check whether HD and 4K content is available for your preferred channels.",
     ],
   },
   {
-    title: "Formula 1 & Motorsport Coverage",
+    title: "Device Compatibility",
     description:
-      "Motorsport enthusiasts can follow qualifying sessions, race weekends, and major racing competitions through sports channels available on compatible IPTV platforms.",
+      "Confirm that your device supports the IPTV player and login method.",
+    listLabel: "Supported platforms include:",
+    items: [
+      "Amazon Firestick & Android TV",
+      "Samsung & LG Smart TVs",
+      "iPhone, iPad & Apple TV",
+      "Windows PC, Mac, MAG & Formuler",
+    ],
   },
   {
-    title: "Cricket & International Sports",
+    title: "Subscription Duration & Terms",
     description:
-      "Cricket remains one of the world's most popular sports. IPTV helps viewers stay connected to international matches, tournaments, and seasonal competitions throughout the year.",
+      "Compare the total package price rather than looking only at the monthly equivalent. Understand the access period, renewal arrangements and any refund or cancellation terms before ordering.",
+  },
+  {
+    title: "Customer Support",
+    description:
+      "Make sure you know how to contact the provider if you experience installation or account problems. Choose a service that clearly explains its subscription terms and has the appropriate rights to distribute the content it offers.",
   },
 ];
 
@@ -66,22 +59,16 @@ export default function WatchLiveSportsSection() {
             className="text-[30px] sm:text-[38px] lg:text-[46px] font-extrabold tracking-tight leading-[1.12] mb-5"
             style={{ color: NAVY }}
           >
-            Watch Live Sports with the Best{" "}
-            <span style={{ color: RED }}>IPTV Subscription UK</span>
+            What to Check Before Buying an{" "}
+            <span style={{ color: RED }}>IPTV UK Subscription</span>
           </h2>
 
           <div className="max-w-3xl space-y-3">
             <p className="text-[#343341] text-[13.5px] sm:text-[15px] leading-relaxed">
-              For many viewers, sports are one of the main reasons for choosing
-              an IPTV subscription. Traditional television services often require
-              multiple subscriptions to access different sporting events, leagues,
-              and competitions. IPTV simplifies the experience by bringing sports
-              entertainment together in one place.
-            </p>
-            <p className="text-[#343341] text-[13.5px] sm:text-[15px] leading-relaxed">
-              Whether you enjoy football, combat sports, motorsports, cricket, or
-              international tournaments, IPTV provides convenient access to sports
-              content across multiple compatible devices.
+              Before paying for an IPTV package, check the following details to
+              make a more informed decision. Choose a service that clearly
+              explains its subscription terms and has the appropriate rights to
+              distribute the content it offers.
             </p>
           </div>
         </motion.div>
@@ -146,12 +133,6 @@ export default function WatchLiveSportsSection() {
                 </div>
               )}
 
-              {/* Optional footer note */}
-              {card.footer && (
-                <p className="mt-4 text-[#343341] text-[12px] sm:text-[12.5px] leading-relaxed italic">
-                  {card.footer}
-                </p>
-              )}
             </motion.div>
           ))}
         </div>

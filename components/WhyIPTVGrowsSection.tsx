@@ -8,12 +8,12 @@ const NAVY = "#0B1E5C";
 const RED = "#D72C2C";
 
 const reasons = [
-  "Access to live television",
-  "Sports coverage",
-  "Movies and TV series",
-  "Flexible viewing options",
-  "Multi-device compatibility",
-  "Convenient streaming experiences",
+  "1 Month — £15 (£15.00/mo)",
+  "3 Months — £25 (£8.33/mo, Save £20)",
+  "6 Months — £40 (£6.67/mo, Save £50)",
+  "12 Months — £70 (£5.83/mo, Save £110)",
+  "Same core features across every plan",
+  "Customer support & setup guidance included",
 ];
 
 export default function WhyIPTVGrowsSection() {
@@ -35,7 +35,7 @@ export default function WhyIPTVGrowsSection() {
               className="text-[28px] sm:text-[34px] lg:text-[40px] font-extrabold tracking-tight leading-[1.15]"
               style={{ color: NAVY }}
             >
-              Why <span style={{ color: RED }}>IPTV</span> Subscriptions Continue to Grow in the <span style={{ color: RED }}>United Kingdom</span>
+              Compare <span style={{ color: RED }}>Brit IPTV</span> Subscription Plans and Prices in the <span style={{ color: RED }}>UK</span>
             </h2>
 
             {/* Red underline accent */}
@@ -46,10 +46,14 @@ export default function WhyIPTVGrowsSection() {
 
             <div className="space-y-5 text-zinc-700 text-[13.5px] sm:text-[15px] leading-relaxed">
               <p>
-                The popularity of IPTV subscriptions continues to increase because viewers want greater control over how and where they watch content.
+                Choose from four flexible IPTV subscription packages. All plans
+                include the same core features, with the main difference being
+                the subscription duration and overall price.
               </p>
               <p>
-                Many households now prefer IPTV because it combines multiple entertainment categories into a single viewing platform.
+                A longer subscription offers better value when you plan to use
+                IPTV regularly, while a shorter package provides more
+                flexibility in subscription duration.
               </p>
             </div>
           </motion.div>
@@ -66,7 +70,7 @@ export default function WhyIPTVGrowsSection() {
               className="text-[17px] sm:text-[19px] font-bold leading-snug mb-5"
               style={{ color: NAVY }}
             >
-              Popular reasons viewers choose IPTV include:
+              Subscription Plan Price &amp; Savings Summary:
             </h3>
 
             <ul className="space-y-4">

@@ -6,84 +6,104 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const faqs = [
   {
-    question: "What is an IPTV Subscription UK?",
+    question: "1. How much does a British IPTV subscription cost at Brit IPTV?",
     answer:
-      "An IPTV Subscription UK allows viewers to stream live television channels, sports, movies, and TV series through an internet connection rather than traditional cable or satellite systems.",
+      "Brit IPTV offers four subscription packages: £15 for one month, £25 for three months, £40 for six months and £70 for twelve months. The annual package provides the lowest monthly equivalent at approximately £5.83.",
   },
   {
-    question: "How does IPTV Subscription work?",
+    question: "2. Which is the best-value IPTV UK subscription?",
     answer:
-      "IPTV delivers television content through internet technology. Users access content through compatible applications on supported devices connected to the internet.",
+      "The 12-month Brit IPTV subscription is the best-value option based on the listed package prices. It costs £70 for the full year and saves £110 compared with purchasing twelve individual monthly packages.",
   },
   {
-    question: "What devices support IPTV subscriptions?",
+    question: "3. Can I get a cheap IPTV UK subscription for £15?",
     answer:
-      "Most IPTV services support Smart TVs, Fire TV Stick devices, Android TV, Apple TV, smartphones, tablets, Windows PCs, and Mac computers.",
+      "Yes. Brit IPTV offers a one-month subscription for £15. You can also choose longer packages for a lower monthly equivalent, with the 12-month plan costing £70.",
   },
   {
-    question: "Can I watch live sports using IPTV?",
+    question: "4. What is included in a British IPTV subscription?",
     answer:
-      "Many IPTV subscriptions provide access to sports channels covering football, UFC, Formula 1, boxing, cricket, and other major sporting events.",
+      "Brit IPTV packages include live British TV channels, sports and entertainment, movies, TV series, HD and 4K content where available, compatible streaming device support and customer assistance.",
   },
   {
-    question: "What internet speed is recommended for IPTV?",
+    question: "5. Does Brit IPTV offer a 12-month IPTV subscription?",
     answer:
-      "A stable internet connection helps provide a smoother viewing experience. Faster internet speeds generally improve HD and 4K streaming performance.",
+      "Yes. The annual IPTV UK subscription costs £70 and offers the lowest monthly equivalent across the four available packages. It includes the same core features as the shorter subscription options.",
   },
   {
-    question: "Does IPTV support HD and 4K streaming?",
+    question: "6. Which IPTV subscription is best for UK viewers?",
     answer:
-      "Many IPTV platforms support HD, Full HD, and 4K quality where content and device compatibility allow.",
+      "The best package depends on your budget and preferred subscription duration. Brit IPTV offers monthly, three-month, six-month and annual options. The 12-month package provides the greatest price saving.",
   },
   {
-    question: "What is IPTV EPG?",
+    question: "7. Can I buy an IPTV subscription UK package for three or six months?",
     answer:
-      "EPG stands for Electronic Program Guide. It helps viewers browse channels, schedules, and upcoming programs more efficiently.",
+      "Yes. Brit IPTV offers a three-month package for £25 and a six-month package for £40. Both options cost less per month than purchasing individual £15 monthly packages.",
   },
   {
-    question: "What is IPTV Catch-Up?",
+    question: "8. Does Brit IPTV provide an IPTV free trial in the UK?",
     answer:
-      "Catch-Up functionality allows viewers to access previously aired content when available through supported IPTV services.",
+      "Trial availability depends on current offers. Contact Brit IPTV to confirm whether a free IPTV trial is available, including its duration, eligibility and conditions.",
   },
   {
-    question: "Can IPTV be used on Firestick?",
+    question: "9. How do I get an IPTV UK subscription?",
     answer:
-      "Yes. Fire TV Stick is one of the most popular devices used for IPTV streaming because it offers a simple setup process and convenient navigation.",
+      "Choose a Brit IPTV package, contact the team through the available ordering channel and follow the payment and activation instructions. Once your account details arrive, install a compatible IPTV player and connect your subscription.",
   },
   {
-    question: "Can IPTV be used on Smart TVs?",
+    question: "10. Which devices support a UK IPTV subscription?",
     answer:
-      "Many IPTV applications are compatible with Samsung Smart TVs, LG Smart TVs, Android TVs, and other supported television platforms.",
+      "Compatible devices include Amazon Firestick, Samsung Smart TVs, LG Smart TVs, Android TV, Android boxes, iPhones, iPads, Apple TV, Windows computers, Mac devices and supported MAG or Formuler boxes. Check player compatibility before installation.",
   },
   {
-    question: "Can I try IPTV before purchasing a subscription?",
+    question: "11. Which IPTV player is best for a British IPTV subscription?",
     answer:
-      "Many IPTV providers offer trial access so users can evaluate compatibility, streaming quality, and overall performance before subscribing.",
+      "The right player depends on your device. TiviMate is a popular choice for compatible Android TV devices, while VLC supports M3U playlist playback on computers. Smart IPTV and IBO Player are options for supported Smart TVs.",
   },
   {
-    question: "What makes a good IPTV provider?",
+    question: "12. Can I use an M3U playlist with my IPTV UK subscription?",
     answer:
-      "Viewers often look for reliable streaming, content variety, device compatibility, ease of setup, customer support, and flexible subscription options.",
+      "Yes, if your subscription and selected IPTV player support M3U playlists. Enter the complete playlist URL in the application's playlist settings to load your available content.",
   },
   {
-    question: "Why are IPTV subscriptions becoming more popular?",
+    question: "13. Can I use Xtream Codes login for IPTV subscription UK services?",
     answer:
-      "Many people prefer IPTV because it offers flexible viewing, broad content access, compatibility across multiple devices, and convenient streaming experiences.",
+      "Yes, where supported. Xtream Codes login typically requires a server URL, username and password. Enter these details into the relevant section of your IPTV player to connect your account.",
   },
   {
-    question: "Is IPTV suitable for sports fans?",
+    question: "14. Does a British IPTV subscription include HD and 4K channels?",
     answer:
-      "Yes. Sports enthusiasts often choose IPTV because it provides access to football, combat sports, motorsports, cricket events, and other major competitions.",
+      "Brit IPTV packages include HD and 4K content where available. Actual resolution depends on the available stream, your device and your internet connection.",
   },
   {
-    question: "Can IPTV be used while traveling?",
+    question: "15. Can I watch British IPTV on Firestick and Smart TV?",
     answer:
-      "Many users access IPTV content while traveling through compatible devices connected to the internet, depending on service availability and network conditions.",
+      "Yes. You can use compatible IPTV applications on supported Firestick, Samsung and LG Smart TV models. Install an appropriate player and connect your subscription using the supported login method.",
   },
   {
-    question: "How long does IPTV activation usually take?",
+    question: "16. Is the 12-month IPTV subscription cheaper than monthly payments?",
     answer:
-      "Activation times vary by provider, but many IPTV services provide access shortly after account setup and verification.",
+      "Yes. Twelve individual monthly packages would cost £180, whereas the Brit IPTV annual package costs £70. You save £110 by choosing the annual option.",
+  },
+  {
+    question: "17. Can I renew my UK IPTV subscription after it expires?",
+    answer:
+      "You can contact Brit IPTV to enquire about purchasing another package after your current subscription expires. Check the available renewal instructions and prices before placing a new order.",
+  },
+  {
+    question: "18. How many devices can I use with one IPTV subscription?",
+    answer:
+      "The number of supported simultaneous connections depends on the subscription conditions. Contact Brit IPTV to confirm the connection limit before purchasing a package.",
+  },
+  {
+    question: "19. What should I do if my IPTV subscription is not working?",
+    answer:
+      "First, check your internet connection, subscription status and login credentials. Restart your IPTV player and refresh your playlist. If the issue continues, contact customer support with your device and error details.",
+  },
+  {
+    question: "20. Is an IPTV subscription legal in the UK?",
+    answer:
+      "IPTV technology itself is legal. However, the legality of a particular service depends on whether it has the necessary rights and permissions to distribute the content it provides. Always choose a provider that offers appropriately licensed content.",
   },
 ];
 

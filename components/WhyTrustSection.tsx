@@ -7,60 +7,58 @@ import {
   ArrowRight,
   FileText,
   Wrench,
-  User,
+  LayoutDashboard,
   List,
-  Lock,
-  Tv,
+  Layers,
+  TrendingUp,
   Headphones,
   Users,
   Star,
-  Check
 } from "lucide-react";
 import { motion } from "framer-motion";
 
 const NAVY = "#0B1E5C";
 const RED = "#D72C2C";
 
-// 10 features for the left card, matched with user's content list
 const features = [
-  "24-Hour Free Trial",
-  "Customer Support",
-  "Easy Setup Process",
-  "HD, Full HD & 4K Streaming",
-  "Compatible with Popular Devices",
-  "Flexible Subscription Options",
-  "IPTV EPG & TV Guide Support",
-  "Instant Activation",
-  "Movies, TV Series & Sports Coverage",
-  "User-Friendly Experience",
+  "IPTV Reseller Panel",
+  "UK Reseller Opportunities",
+  "Subscription Management",
+  "Flexible Reseller Packages",
+  "Business Growth Opportunities",
+  "Reseller Assistance",
 ];
 
-// 5 support items for the right timeline
 const supportItems = [
   {
-    icon: User,
-    title: "IPTV Activation Assistance",
-    desc: "Receive help activating your account and connecting supported devices with ease.",
+    icon: LayoutDashboard,
+    title: "IPTV Reseller Panel",
+    desc: "Manage customer accounts and subscription activities through an available reseller dashboard.",
+  },
+  {
+    icon: Users,
+    title: "UK Reseller Opportunities",
+    desc: "Explore options for serving customers looking for IPTV UK subscriptions.",
   },
   {
     icon: List,
-    title: "Playlist Setup Support",
-    desc: "Get guidance on adding playlist URLs and supported login methods inside our IPTV service.",
+    title: "Subscription Management",
+    desc: "Organise customer subscriptions and account details.",
   },
   {
-    icon: Lock,
-    title: "Login & Access Assistance",
-    desc: "Need help with portal URL, configuration, username setup, or password access? Our team can assist.",
+    icon: Layers,
+    title: "Flexible Reseller Packages",
+    desc: "Enquire about available reseller credits and package requirements.",
   },
   {
-    icon: Tv,
-    title: "Device Setup Help",
-    desc: "We provide support for compatible devices and IPTV configuration for smooth streaming.",
+    icon: TrendingUp,
+    title: "Business Growth Opportunities",
+    desc: "Build your own customer base with an IPTV reseller service.",
   },
   {
     icon: Headphones,
-    title: "Technical Support",
-    desc: "If you face setup issues, activation problems, or general questions, our support team is here to help.",
+    title: "Reseller Assistance",
+    desc: "Get guidance about panel access, account setup and reseller enquiries.",
   },
 ];
 
@@ -78,10 +76,11 @@ export default function WhyTrustSection() {
           className="lg:col-span-5 flex flex-col order-1"
         >
           <h2
-            className="text-[28px] sm:text-4xl lg:text-[44px] font-extrabold tracking-tight leading-[1.12]"
+            className="text-[28px] sm:text-4xl lg:text-[42px] font-extrabold tracking-tight leading-[1.12]"
             style={{ color: NAVY }}
           >
-            Why <span style={{ color: RED }}>Viewers</span> Trust Our IPTV Subscription <span style={{ color: RED }}>UK Service</span>
+            Become an <span style={{ color: RED }}>IPTV Reseller</span> in the UK with the{" "}
+            <span style={{ color: RED }}>Best Reseller Panel</span>
           </h2>
 
           {/* Red underline accent */}
@@ -92,14 +91,15 @@ export default function WhyTrustSection() {
 
           <div className="space-y-4 text-[#343341] text-[13.5px] sm:text-[15px] leading-relaxed">
             <p>
-              Trust plays a significant role when choosing an IPTV provider. Viewers want confidence that they are selecting a service focused on reliability, convenience, and user satisfaction.
-            </p>
-            <p>
-              Our IPTV Subscription UK service is built around the features viewers value most.
+              Looking to start your own IPTV business? Explore our IPTV reseller
+              opportunities and learn how an IPTV reseller panel can help you
+              manage customer subscriptions. Our reseller options are designed
+              for individuals and businesses interested in offering IPTV
+              services to customers across the UK.
             </p>
           </div>
 
-          {/* Card: Why Users Choose Our IPTV Service */}
+          {/* Card: Why Explore Our IPTV Reseller Opportunities? */}
           <div className="mt-7 rounded-2xl border border-zinc-200 bg-white p-5 sm:p-6 shadow-[0_2px_16px_rgba(11,30,92,0.04)]">
             <div className="flex items-center gap-2.5 pb-4 border-b border-zinc-100">
               <div
@@ -109,7 +109,7 @@ export default function WhyTrustSection() {
                 <Star className="h-4.5 w-4.5 fill-current" />
               </div>
               <h3 className="text-[15px] sm:text-[16px] font-extrabold" style={{ color: NAVY }}>
-                Why Users Choose Our IPTV Service
+                Why Explore Our IPTV Reseller Opportunities?
               </h3>
             </div>
             
@@ -135,7 +135,9 @@ export default function WhyTrustSection() {
 
           {/* Bottom small description */}
           <p className="mt-6 text-[#343341] text-[13.5px] sm:text-[15px] leading-relaxed">
-            Whether you are new to IPTV or already familiar with streaming services, our goal is to provide a dependable entertainment experience designed around modern viewing habits.
+            <strong>Interested in Becoming an IPTV Reseller?</strong> Contact our
+            team to discuss the available IPTV reseller UK packages, panel access
+            and requirements.
           </p>
 
           {/* Buttons */}
@@ -143,34 +145,23 @@ export default function WhyTrustSection() {
             <motion.a
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              href="/contact/"
+              href="/reseller-panel/"
               className="inline-flex h-12 items-center justify-center gap-2 rounded-xl px-6 text-[13px] sm:text-sm font-bold text-white shadow-lg shadow-red-500/20 transition-all"
               style={{ backgroundColor: RED }}
             >
-              <span>Start Free Trial</span>
+              <span>Become an IPTV Reseller</span>
               <ArrowRight className="h-4 w-4" />
             </motion.a>
 
             <motion.a
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              href="#comparison"
+              href="/contact/"
               className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-zinc-200 bg-white px-6 text-[13px] sm:text-sm font-bold transition-all hover:bg-zinc-50"
               style={{ color: NAVY }}
             >
               <FileText className="h-4 w-4" />
-              <span>View Plans</span>
-            </motion.a>
-
-            <motion.a
-              whileHover={{ scale: 1.02 }}
-              whileTap={{ scale: 0.98 }}
-              href="/installation-guide/"
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-zinc-200 bg-white px-6 text-[13px] sm:text-sm font-bold transition-all hover:bg-zinc-50"
-              style={{ color: NAVY }}
-            >
-              <Wrench className="h-4 w-4" />
-              <span>Installation Guide</span>
+              <span>Enquire About Reseller Panel</span>
             </motion.a>
           </div>
         </motion.div>

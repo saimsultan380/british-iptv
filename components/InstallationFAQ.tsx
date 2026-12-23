@@ -9,54 +9,79 @@ const RED = "#D72C2C";
 
 const faqs = [
   {
-    question: "How do I install IPTV on my device?",
+    question: "How do I install British IPTV?",
     answer:
-      "Choose your device from this guide, install the recommended IPTV application, and enter the login or activation details provided with your subscription. The exact steps vary slightly depending on the device.",
+      "Download a compatible IPTV player, open the playlist setup section, and enter your Xtream Codes credentials or M3U playlist URL. Save your account and wait for the channels to load.",
   },
   {
-    question: "What information do I need before installing IPTV?",
+    question: "How do I install IPTV UK on Firestick?",
     answer:
-      "You should have your IPTV login credentials, subscription details, and a stable internet connection. Some applications may also require a Device ID, MAC Address, or Portal URL.",
+      "Open the Amazon Appstore, install a compatible IPTV player, and enter your subscription details. If the app is unavailable, check the developer's official installation instructions.",
   },
   {
-    question: "Which devices support IPTV installation?",
+    question: "Can I install IPTV directly on my Smart TV?",
     answer:
-      "Our IPTV service supports Amazon Fire TV Stick, Android TV, Google Chromecast, Samsung Smart TV, LG Smart TV, Sony Smart TV, Philips Smart TV, Hisense Smart TV, TCL Smart TV, VIDAA TV, Apple TV, iPhone, iPad, Android devices, Windows PC, Mac, MAG Box, Formuler Box, and NVIDIA Shield TV.",
+      "Yes. Compatible Samsung and LG Smart TVs can run IPTV players available through their respective app stores.",
   },
   {
-    question: "How long does IPTV setup usually take?",
+    question: "Do I need an M3U URL to install IPTV?",
     answer:
-      "Most users complete the installation within a few minutes when they follow the recommended setup instructions for their device.",
+      "Not always. You can use an Xtream Codes login instead if your IPTV player and subscription support it.",
   },
   {
-    question: "Do I need technical knowledge to install IPTV?",
+    question: "What is an Xtream Codes login?",
     answer:
-      "No. This IPTV Setup Guide is written for beginners as well as experienced users. Simply follow the instructions for your device.",
+      "Xtream Codes login connects your IPTV player to your subscription using a server URL, username, and password.",
   },
   {
-    question: "What should I do if my IPTV login details do not work?",
+    question: "Which IPTV player should I use in the UK?",
     answer:
-      "Check that the information has been entered correctly. If the problem continues, contact our support team so we can verify your account details.",
+      "TiviMate and IPTV Smarters are popular options for compatible Android TV devices. Samsung, LG, iOS and other devices may require different players.",
   },
   {
-    question: "Which IPTV application should I install?",
+    question: "Can I install IPTV without a Downloader code?",
     answer:
-      "The recommended IPTV application depends on your device. Each section of this guide lists the supported applications for that platform.",
+      "Yes. You can install compatible IPTV players directly from your device's official app store when available. A Downloader code is not required for every installation.",
   },
   {
-    question: "Can I install IPTV on more than one device?",
+    question: "Why is my IPTV M3U playlist not working?",
     answer:
-      "Your subscription options determine how many devices can be used. If you are unsure, contact our support team for guidance.",
+      "Check the playlist URL, subscription status, and internet connection. Make sure your IPTV player supports M3U playlists.",
   },
   {
-    question: "Why is my IPTV buffering?",
+    question: "Can I watch British IPTV on my mobile phone?",
     answer:
-      "Buffering is often related to internet stability, device performance, or application settings. A reliable internet connection and the recommended IPTV application usually provide the best streaming experience.",
+      "Yes. You can install a compatible IPTV player on Android phones, iPhones and tablets.",
   },
   {
-    question: "Where can I get help if I have installation problems?",
+    question: "Can I use the same IPTV subscription on multiple devices?",
     answer:
-      "Our technical support team is available to assist with setup questions, activation, application recommendations, and device configuration whenever you need help.",
+      "You can install a player on multiple compatible devices, but simultaneous streaming depends on the number of connections included in your subscription.",
+  },
+  {
+    question: "Do IPTV players include channels?",
+    answer:
+      "Most IPTV players do not include channels. They require a compatible playlist or subscription from a provider.",
+  },
+  {
+    question: "How long does IPTV installation take?",
+    answer:
+      "Installing a player and entering your login details usually takes a few minutes. Larger playlists may take longer to load.",
+  },
+  {
+    question: "How do I update my IPTV UK subscription playlist?",
+    answer:
+      "Open your IPTV player, go to playlist settings, and select the refresh or update option.",
+  },
+  {
+    question: "Do I need to pay for an IPTV player?",
+    answer:
+      "Some IPTV players are free, while others charge an activation fee or offer optional premium features. Check the app's pricing before installation.",
+  },
+  {
+    question: "Why are my IPTV channels not showing after installation?",
+    answer:
+      "Check your login credentials, refresh your playlist, and confirm that your subscription remains active. Contact support if the issue continues.",
   },
 ];
 
@@ -86,7 +111,7 @@ export default function InstallationFAQ() {
           style={{ color: NAVY }}
         >
           Frequently Asked Questions About{" "}
-          <span style={{ color: RED }}>IPTV Installation</span>
+          <span style={{ color: RED }}>IPTV UK Installation</span>
         </h2>
       </motion.div>
 

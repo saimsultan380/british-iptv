@@ -63,11 +63,13 @@ export default function Hero() {
               className="text-[22px] sm:text-4xl lg:text-[44px] font-bold sm:font-extrabold tracking-tight leading-[1.12]"
               style={{ color: NAVY }}
             >
-              <SkewedLine delay={0}>IPTV UK &ndash; Premium IPTV</SkewedLine>
+              <SkewedLine delay={0}>British IPTV: Buy IPTV UK &amp;</SkewedLine>
               <SkewedLine delay={0.08}>
-                Subscription for Live TV, Sports,
+                United Kingdom IPTV &ndash; Get
               </SkewedLine>
-              <SkewedLine delay={0.16}>Movies &amp; Series</SkewedLine>
+              <SkewedLine delay={0.16}>
+                Discounted IPTV Subscription UK
+              </SkewedLine>
             </h1>
 
             <motion.div
@@ -86,27 +88,21 @@ export default function Hero() {
                 }}
               />
               <p>
-                Looking for a reliable IPTV UK service that delivers smooth
-                streaming, premium entertainment, and instant access to live
-                television? Our IPTV UK platform is designed for viewers who want
-                a simple way to enjoy live channels, sports, movies, and TV
-                series from one place.
+                Enjoy quality entertainment with Brit IPTV, your destination for
+                British IPTV streaming across the UK. Our IPTV British service
+                brings live television, sports, news, series, movies, and
+                entertainment together in one convenient platform.
               </p>
               <p>
-                Whether you enjoy football, blockbuster movies, international
-                channels, documentaries, or family entertainment, our IPTV
-                Subscription UK service brings everything together in one
-                easy-to-use platform. With support for Smart TVs, Firestick,
-                Android devices, Apple TV, tablets, and computers, you can enjoy
-                your favorite content wherever you are.
+                Explore our IPTV UK subscription options and find a package
+                according to your viewing needs. Whether you are looking for a
+                reliable UK IPTV subscription or want to explore United Kingdom
+                IPTV before purchasing, request an IPTV UK free trial and
+                discover what Brit IPTV has to offer.
               </p>
               <p>
-                Unlike traditional television services, IPTV offers flexibility,
-                convenience, and access to a much larger content library. More
-                importantly, you can start streaming within minutes and explore
-                the service with a 24-hour free trial before making a decision.
-                Experience premium streaming, live sports, and entertainment with
-                instant activation and simple setup.
+                Without paying a single penny, get a free IPTV trial UK for 24
+                hours.
               </p>
             </motion.div>
 
@@ -117,32 +113,6 @@ export default function Hero() {
               transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1], delay: 0.3 }}
               className="hidden lg:flex items-center gap-4 mt-8"
             >
-              <motion.a
-                whileHover={{ scale: 1.02 }}
-                whileTap={{ scale: 0.98 }}
-                href="/contact/"
-                className="group inline-flex items-center gap-3 rounded-xl border border-zinc-200 bg-white px-4 py-3 shadow-[0_4px_20px_rgba(11,30,92,0.06)] hover:shadow-[0_8px_28px_rgba(11,30,92,0.12)] transition-shadow"
-              >
-                <span
-                  className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full"
-                  style={{ backgroundColor: NAVY }}
-                >
-                  <Play className="h-4 w-4 text-white" fill="currentColor" />
-                </span>
-                <span
-                  className="text-left text-[13px] font-bold leading-tight"
-                  style={{ color: NAVY }}
-                >
-                  Start Your IPTV UK
-                  <br />
-                  Free Trial Today
-                </span>
-                <ArrowRight
-                  className="h-4 w-4 ml-2 transition-transform group-hover:translate-x-1"
-                  style={{ color: RED }}
-                />
-              </motion.a>
-
               <motion.a
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
@@ -159,9 +129,35 @@ export default function Hero() {
                   className="text-left text-[13px] font-bold leading-tight"
                   style={{ color: NAVY }}
                 >
-                  Get Instant
+                  Buy IPTV
                   <br />
-                  Access Now
+                  Subscription
+                </span>
+                <ArrowRight
+                  className="h-4 w-4 ml-2 transition-transform group-hover:translate-x-1"
+                  style={{ color: RED }}
+                />
+              </motion.a>
+
+              <motion.a
+                whileHover={{ scale: 1.02 }}
+                whileTap={{ scale: 0.98 }}
+                href="/contact/"
+                className="group inline-flex items-center gap-3 rounded-xl border border-zinc-200 bg-white px-4 py-3 shadow-[0_4px_20px_rgba(11,30,92,0.06)] hover:shadow-[0_8px_28px_rgba(11,30,92,0.12)] transition-shadow"
+              >
+                <span
+                  className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full"
+                  style={{ backgroundColor: NAVY }}
+                >
+                  <Play className="h-4 w-4 text-white" fill="currentColor" />
+                </span>
+                <span
+                  className="text-left text-[13px] font-bold leading-tight"
+                  style={{ color: NAVY }}
+                >
+                  Get IPTV UK
+                  <br />
+                  Free Trial
                 </span>
                 <ArrowRight
                   className="h-4 w-4 ml-2 transition-transform group-hover:translate-x-1"

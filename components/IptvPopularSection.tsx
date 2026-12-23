@@ -16,13 +16,18 @@ const RED = "#D72C2C";
 const BLUE = "#5B9BD5";
 
 const categories = [
-  "Live television",
-  "Sports coverage",
-  "Movies",
-  "TV series",
-  "News channels",
-  "Documentary content",
-  "Family entertainment",
+  "IPTV Subscription and Package Enquiries",
+  "IPTV Installation and Setup Assistance",
+  "Account Login and Activation Issues",
+  "UK IPTV Buffering and Freezing Problems",
+  "IPTV Not Working & IPTV Down or Service Disruptions",
+  "IPTV Channels Not Loading or Playing",
+  "IPTV Streaming Quality and Playback Issues",
+  "IPTV App Errors and Connection Problems",
+  "EPG and Channel List Not Updating",
+  "IPTV Player Configuration Assistance",
+  "Internet Connectivity and Streaming Troubleshooting",
+  "General Customer Support Enquiries",
 ];
 
 const featureCards: {
@@ -32,43 +37,43 @@ const featureCards: {
 }[] = [
   {
     icon: Monitor,
-    title: "Smart TV",
-    description: "Stream directly on your television.",
+    title: "Setup & Installation",
+    description: "Step-by-step guidance for Smart TVs, Firestick and boxes.",
   },
   {
     icon: Smartphone,
-    title: "Mobile",
-    description: "Watch on the go anytime, anywhere.",
+    title: "Account Activation",
+    description: "Quick help with login credentials and activation.",
   },
   {
     icon: Tablet,
-    title: "Tablet",
-    description: "Enjoy content on your tablet.",
+    title: "Player Configuration",
+    description: "Support for TiviMate, IPTV Smarters Pro, IBO Player & more.",
   },
   {
     icon: Laptop,
-    title: "Computer",
-    description: "Stream on laptops and desktops.",
+    title: "EPG & Channel Lists",
+    description: "Assistance when EPG or channel lists need refreshing.",
   },
   {
     icon: "live-tv",
-    title: "Live TV",
-    description: "Access thousands of live channels.",
+    title: "Playback & Buffering",
+    description: "Troubleshooting buffering, freezing or playback issues.",
   },
   {
     icon: "sports",
-    title: "Sports",
-    description: "Never miss your favorite matches.",
+    title: "Connectivity Checks",
+    description: "Guidance on internet stability and app connection errors.",
   },
   {
     icon: Clapperboard,
-    title: "Movies",
-    description: "Watch the latest movies on demand.",
+    title: "Subscription Help",
+    description: "Renewals, package upgrades and plan enquiries.",
   },
   {
     icon: "family",
-    title: "Family Content",
-    description: "Entertainment for all ages.",
+    title: "Dedicated UK Support",
+    description: "Friendly customer assistance via Contact & WhatsApp.",
   },
 ];
 
@@ -221,8 +226,8 @@ export default function IptvPopularSection() {
             className="text-[28px] font-extrabold leading-[1.12] tracking-tight sm:text-4xl lg:text-[42px]"
             style={{ color: NAVY }}
           >
-            What Makes <span style={{ color: RED }}>IPTV UK</span> Popular Among
-            Modern Viewers?
+            Dedicated IPTV Customer Support and{" "}
+            <span style={{ color: RED }}>Technical Assistance for UK Viewers</span>
           </h2>
 
           <div
@@ -232,17 +237,8 @@ export default function IptvPopularSection() {
 
           <div className="mt-4 space-y-4 text-[13px] leading-relaxed text-[#343341] sm:mt-5 sm:text-[15px]">
             <p>
-              The popularity of IPTV UK continues to grow because viewers want
-              more control over how and where they watch content.
-            </p>
-            <p>
-              Instead of relying on a single television setup, IPTV allows users
-              to stream across Smart TVs, smartphones, tablets, computers, and
-              streaming devices.
-            </p>
-            <p>
-              Many viewers appreciate IPTV because it combines multiple
-              entertainment categories into one platform, including:
+              Our support team assists UK viewers with setup, activation,
+              troubleshooting, and subscription enquiries:
             </p>
           </div>
 
@@ -265,16 +261,28 @@ export default function IptvPopularSection() {
             ))}
           </ul>
 
-          <motion.p
-            initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.45, delay: 0.45 }}
-            className="mt-6 text-[13px] leading-relaxed text-[#343341] sm:text-[15px]"
-          >
-            This flexibility makes IPTV an attractive option for households with
-            different viewing preferences.
-          </motion.p>
+          <div className="mt-7 flex flex-wrap gap-3">
+            <motion.a
+              whileHover={{ scale: 1.02 }}
+              whileTap={{ scale: 0.98 }}
+              href="/contact/"
+              className="inline-flex h-12 items-center justify-center rounded-xl px-6 text-[13px] sm:text-sm font-bold text-white shadow-[0_10px_28px_rgba(215,44,44,0.28)]"
+              style={{ backgroundColor: RED }}
+            >
+              Contact Support
+            </motion.a>
+            <motion.a
+              whileHover={{ scale: 1.02 }}
+              whileTap={{ scale: 0.98 }}
+              href={`https://wa.me/447482794475?text=${encodeURIComponent("Hi, I need IPTV customer support")}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex h-12 items-center justify-center rounded-xl border border-zinc-200 bg-white px-6 text-[13px] sm:text-sm font-bold hover:bg-zinc-50"
+              style={{ color: NAVY }}
+            >
+              WhatsApp Us
+            </motion.a>
+          </div>
         </motion.div>
 
         {/* Right: feature grid */}

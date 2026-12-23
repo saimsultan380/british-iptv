@@ -19,64 +19,64 @@ const RED = "#D72C2C";
 const features = [
   {
     icon: Tv,
-    title: "Live TV Streaming",
+    title: "Flexible IPTV Subscription Plans",
     description:
-      "Watch live television channels across multiple categories from one platform.",
+      "Choose from 1, 3, 6 and 12-month packages starting at £15. Select a subscription duration that suits your budget and viewing requirements.",
   },
   {
     icon: Trophy,
-    title: "Sports Streaming",
+    title: "Better Value with the 12-Month Package",
     description:
-      "Follow football, motorsports, combat sports, cricket events, and other major sporting competitions throughout the year.",
+      "Get a full year of IPTV access for £70. The annual package offers the lowest monthly equivalent at approximately £5.83, saving you £110 compared with twelve individual monthly purchases.",
   },
   {
     icon: Film,
-    title: "Movies & TV Series",
+    title: "Live TV, Sports and On-Demand Entertainment",
     description:
-      "Access a growing entertainment library featuring popular movies, television series, and on-demand content.",
-  },
-  {
-    icon: LayoutList,
-    title: "IPTV EPG & TV Guide",
-    description:
-      "Browse channels, schedules, and upcoming programs with a clear electronic program guide.",
-  },
-  {
-    icon: RotateCcw,
-    title: "Catch-Up Features",
-    description:
-      "Stay connected to previously aired content when catch-up options are available.",
-  },
-  {
-    icon: MonitorSmartphone,
-    title: "Multi-Device Compatibility",
-    description:
-      "Enjoy IPTV on Smart TVs, streaming devices, mobile devices, tablets, and computers.",
+      "Access available British TV channels, sports, movies and TV series through your active subscription and compatible IPTV player.",
   },
   {
     icon: Monitor,
-    title: "HD, Full HD & 4K Support",
+    title: "HD and 4K Content Where Available",
     description:
-      "Where available, enjoy high-quality streaming designed for modern displays.",
+      "Enjoy available content in HD and 4K, depending on the channel, streaming device and internet connection.",
     badge: "4K",
   },
   {
-    icon: Heart,
-    title: "Better IPTV Experience",
+    icon: MonitorSmartphone,
+    title: "Compatibility with Popular Streaming Devices",
     description:
-      "Enjoy live television, sports, movies, and entertainment from one convenient platform.",
+      "Set up your subscription on compatible Amazon Firestick, Samsung and LG Smart TVs, Android TV boxes, smartphones, tablets and computers.",
+  },
+  {
+    icon: LayoutList,
+    title: "Simple IPTV Setup and Activation",
+    description:
+      "Connect your subscription using a supported M3U playlist or Xtream Codes login. Follow our installation instructions to configure your preferred IPTV player.",
+  },
+  {
+    icon: RotateCcw,
+    title: "Customer Support When You Need Assistance",
+    description:
+      "Get help with subscription enquiries, account setup, IPTV player compatibility and common installation issues.",
+  },
+  {
+    icon: Heart,
+    title: "Choose Your Brit IPTV Subscription",
+    description:
+      "Flexible subscription options with straightforward setup and customer assistance.",
     isCta: true,
   },
 ];
 
 const bulletItems = [
-  "Live TV Streaming",
-  "Sports Streaming",
-  "Movies & TV Series",
-  "IPTV EPG & TV Guide",
-  "Catch-Up Features",
-  "Multi-Device Compatibility",
-  "HD, Full HD & 4K Support",
+  "Flexible IPTV Subscription Plans",
+  "Better Value with the 12-Month Package",
+  "Live TV, Sports and On-Demand Entertainment",
+  "HD and 4K Content Where Available",
+  "Compatibility with Popular Streaming Devices",
+  "Simple IPTV Setup and Activation",
+  "Customer Support When You Need Assistance",
 ];
 
 export default function BestIPTVFeaturesSection() {
@@ -98,9 +98,9 @@ export default function BestIPTVFeaturesSection() {
               className="text-[28px] sm:text-[32px] lg:text-[38px] font-extrabold tracking-tight leading-[1.15]"
               style={{ color: NAVY }}
             >
-              Best{" "}
-              <span style={{ color: RED }}>IPTV Subscription</span>{" "}
-              UK Features for Modern Entertainment
+              Why Choose{" "}
+              <span style={{ color: RED }}>Brit IPTV</span>{" "}
+              for Your UK IPTV Subscription?
             </h2>
 
             {/* Red underline accent */}
@@ -111,15 +111,11 @@ export default function BestIPTVFeaturesSection() {
 
             {/* Body paragraphs */}
             <p className="text-[#343341] text-[13px] sm:text-[14px] leading-relaxed mb-4">
-              The best IPTV subscription services focus on delivering more than
-              just channels. They provide an entertainment ecosystem designed
-              around convenience, accessibility, and viewing quality.
-            </p>
-
-            <p className="text-[#343341] text-[13px] sm:text-[14px] leading-relaxed mb-5">
-              From live TV and sports to movies, TV series, and advanced viewing
-              tools, IPTV helps users enjoy a more flexible entertainment
-              experience from one platform.
+              Choosing the right British IPTV subscription means finding a
+              package that fits your budget, supports your devices and provides
+              access to the content you enjoy. Brit IPTV offers flexible
+              subscription options with straightforward setup and customer
+              assistance.
             </p>
 
             {/* Bullet list */}
@@ -127,7 +123,7 @@ export default function BestIPTVFeaturesSection() {
               className="text-[13px] font-semibold mb-3"
               style={{ color: NAVY }}
             >
-              Core features often include:
+              Why viewers choose Brit IPTV:
             </p>
             <ul className="space-y-1.5 mb-8">
               {bulletItems.map((item) => (

@@ -31,36 +31,36 @@ const entertainmentItems = [
 const topCards = [
   {
     icon: ShieldCheck,
-    title: "Reliable Streaming Experience",
+    title: "Live British TV Channels",
     description:
-      "A quality viewing experience begins with stability. Fast channel access, smooth navigation, and consistent performance help create a more enjoyable streaming environment.",
+      "Access available live television channels through a compatible IPTV player. Browse the channel categories and select the programmes you want to watch.",
   },
   {
     icon: Library,
-    title: "Extensive Entertainment Library",
+    title: "Sports, Movies & TV Series",
     description:
-      "Our IPTV platform provides access to a broad selection of content categories, including:",
+      "Watch available sports, entertainment, movies and series through your active subscription:",
     isList: true,
   },
   {
     icon: MonitorSmartphone,
-    title: "Flexible Viewing Across Devices",
+    title: "HD and 4K Streaming Quality",
     description:
-      "Watch your favorite content on compatible Smart TVs, Fire TV Stick devices, Android TV, Apple TV, smartphones, tablets, Windows PCs, and Mac devices.",
+      "Enjoy available HD and 4K content on supported channels and devices. Your actual viewing quality depends on the stream resolution, device capabilities, and internet connection.",
   },
   {
     icon: Settings2,
-    title: "Easy Setup & Quick Access",
+    title: "Compatible IPTV Devices",
     description:
-      "Whether you are new to IPTV or already familiar with streaming services, getting started is straightforward and beginner-friendly.",
+      "Use your subscription on supported Amazon Firestick, Android TV, Smart TVs, smartphones, tablets and computers. Choose an IPTV player that supports your subscription login method.",
   },
 ];
 
 const bottomCard = {
   icon: Clock,
-  title: "24-Hour Trial Available",
+  title: "Customer Support and Installation Assistance",
   description:
-    "Explore the service, test device compatibility, and evaluate the viewing experience before choosing a subscription plan.",
+    "Get assistance with subscription enquiries, account setup, compatible IPTV players, and common installation problems.",
 };
 
 function RedLine() {
@@ -92,8 +92,8 @@ export default function WhatMakesDifferentSection() {
               className="text-[28px] sm:text-[34px] lg:text-[38px] font-extrabold tracking-tight leading-[1.15]"
               style={{ color: NAVY }}
             >
-              What Makes Our IPTV Subscription{" "}
-              <span style={{ color: RED }}>UK</span> Different?
+              Everything Included in Your{" "}
+              <span style={{ color: RED }}>British IPTV</span> Subscription
             </h2>
 
             {/* Red underline accent */}
@@ -103,14 +103,14 @@ export default function WhatMakesDifferentSection() {
             />
 
             <p className="text-[#343341] text-[13px] sm:text-[14.5px] leading-relaxed mb-4">
-              Choosing an IPTV subscription is not simply about finding channels.
-              The quality of the overall experience plays a significant role in
-              long-term satisfaction.
+              Every Brit IPTV package provides access to the same core
+              subscription features. You can choose a monthly or annual plan
+              without changing the included features.
             </p>
 
             <p className="text-[#343341] text-[13px] sm:text-[14.5px] leading-relaxed mb-8 sm:mb-10">
-              Our IPTV Subscription UK service focuses on the features viewers
-              value most.
+              Choose your Brit IPTV subscription and enjoy live British TV,
+              sports, movies, and series with customer support included.
             </p>
 
             {/* CTA buttons

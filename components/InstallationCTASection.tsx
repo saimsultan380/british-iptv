@@ -40,62 +40,48 @@ export default function InstallationCTASection() {
             className="text-[24px] sm:text-4xl lg:text-[42px] font-extrabold tracking-tight leading-[1.15] mb-4 sm:mb-5"
             style={{ color: NAVY }}
           >
-            Need Help Completing Your{" "}
-            <span style={{ color: RED }}>IPTV Setup</span>?
+            Ready to Stream{" "}
+            <span style={{ color: RED }}>British IPTV</span>? Get Your Device
+            Set Up with Brit IPTV
           </h2>
 
           <p className="text-[#343341] text-[13px] sm:text-[15px] leading-relaxed mb-5 sm:mb-6">
-            Every device is different, but the goal is always the same—getting
-            you connected quickly so you can start enjoying your IPTV
-            subscription.
+            Ready to watch British IPTV on your favourite screen? Set up your
+            IPTV UK subscription on Firestick, Smart TV, Android or iOS with our
+            easy-to-follow installation guides. If you need help with player
+            activation, Xtream Codes login or M3U playlist configuration, our
+            Brit IPTV support team is here to assist you.
           </p>
-
-          <p
-            className="text-[13px] sm:text-[14px] font-bold mb-4 sm:mb-5"
-            style={{ color: NAVY }}
-          >
-            If you experience any difficulties during installation, our support
-            team is available to help with:
-          </p>
-
-          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-2.5 text-left w-full max-w-xl mb-6 sm:mb-8">
-            {supportAreas.map((item) => (
-              <li
-                key={item}
-                className="flex items-center gap-2.5 text-[12.5px] sm:text-[13px] text-zinc-700"
-              >
-                <CheckCircle2
-                  className="h-4 w-4 shrink-0"
-                  style={{ color: RED }}
-                />
-                <span>{item}</span>
-              </li>
-            ))}
-          </ul>
 
           <p className="text-[#343341] text-[13px] sm:text-[14px] leading-relaxed mb-8 sm:mb-10">
-            We are committed to making your IPTV installation process as smooth
-            and straightforward as possible.
+            Get your device set up and start streaming your favourite live TV
+            channels, movies and series.
           </p>
 
-          <motion.a
-            whileHover={{ scale: 1.03 }}
-            whileTap={{ scale: 0.97 }}
-            href={supportHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex h-11 sm:h-12 items-center justify-center gap-2 rounded-lg px-6 sm:px-8 text-[12.5px] sm:text-sm font-bold text-white shadow-md shadow-red-500/20 transition-colors whitespace-nowrap"
-            style={{ backgroundColor: RED }}
-          >
-            <Headphones className="h-4 w-4" />
-            Contact Our Support Team
-            <ArrowRight className="h-4 w-4" />
-          </motion.a>
-
-          <p className="mt-5 sm:mt-6 text-[#343341] text-[12px] sm:text-[13px] leading-relaxed max-w-xl">
-            Need assistance? Reach out to our team for fast IPTV installation and
-            setup support so you can start streaming with confidence.
-          </p>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <motion.a
+              whileHover={{ scale: 1.03 }}
+              whileTap={{ scale: 0.97 }}
+              href="/subscription-plans/"
+              className="inline-flex h-11 sm:h-12 items-center justify-center gap-2 rounded-lg px-6 sm:px-8 text-[12.5px] sm:text-sm font-bold text-white shadow-md shadow-red-500/20 transition-colors whitespace-nowrap"
+              style={{ backgroundColor: RED }}
+            >
+              Get IPTV UK Subscription
+              <ArrowRight className="h-4 w-4" />
+            </motion.a>
+            <motion.a
+              whileHover={{ scale: 1.03 }}
+              whileTap={{ scale: 0.97 }}
+              href={supportHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex h-11 sm:h-12 items-center justify-center gap-2 rounded-lg border border-zinc-200 bg-white px-6 sm:px-8 text-[12.5px] sm:text-sm font-bold transition-colors hover:bg-zinc-50 whitespace-nowrap"
+              style={{ color: NAVY }}
+            >
+              <Headphones className="h-4 w-4" />
+              Contact Us for Setup Help
+            </motion.a>
+          </div>
         </div>
       </motion.div>
     </section>

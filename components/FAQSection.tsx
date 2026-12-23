@@ -6,109 +6,74 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const faqs = [
   {
-    question: "What is IPTV UK?",
+    question: "1. What is British IPTV and how does it work?",
     answer:
-      "IPTV UK refers to internet-based television services that allow users to stream live channels, movies, sports, and television series through an internet connection rather than traditional broadcasting methods. Many viewers choose IPTV because it offers greater flexibility and device compatibility.",
+      "British IPTV delivers television content over an internet connection instead of traditional satellite or cable services. You can use a compatible IPTV player and subscription details to access available content on supported devices.",
   },
   {
-    question: "How does IPTV work?",
+    question: "2. What channels can I watch with a UK IPTV subscription?",
     answer:
-      "IPTV delivers television content through internet technology instead of traditional cable or satellite systems. Users access content through compatible applications and supported devices connected to the internet.",
+      "Your available channel selection depends on the subscription package and service. It may include British entertainment, news, lifestyle, documentaries, children's programming and international channels.",
   },
   {
-    question: "Which devices support IPTV UK?",
+    question: "3. Does Brit IPTV offer a 12-month subscription plan?",
     answer:
-      "Most IPTV services support Smart TVs, Fire TV Stick, Android TV, Apple TV, smartphones, tablets, Windows PCs, and Mac devices. Compatibility may vary depending on the application being used.",
+      "Yes, our 12-month IPTV subscription costs £70, which works out at approximately £5.83 per month. It offers better value than purchasing shorter subscription packages.",
   },
   {
-    question: "What internet speed is recommended for IPTV?",
+    question: "4. Can I get a 24-hour IPTV UK free trial?",
     answer:
-      "A stable internet connection is important for smooth streaming. Higher video quality, including HD and 4K content, generally benefits from faster internet speeds and reliable network performance.",
+      "Yes, you can request a 24-hour free trial to explore the service before purchasing. Test the available features and check compatibility with your preferred device.",
   },
   {
-    question: "Can I watch live sports using IPTV?",
+    question: "5. Does British IPTV support 4K streaming?",
     answer:
-      "Many IPTV services include sports channels that provide access to football, combat sports, motorsports, cricket, and other major sporting events depending on the package and content availability.",
+      "Yes, 4K IPTV content is available where supported. Use a compatible 4K television or streaming device and a suitable internet connection for the best viewing experience.",
   },
   {
-    question: "What is an IPTV EPG?",
+    question: "6. Which devices can I use for IPTV streaming in the UK?",
     answer:
-      "EPG stands for Electronic Program Guide. It helps users browse channel schedules, upcoming programs, and content listings in a structured format.",
+      "You can use compatible devices such as Amazon Firestick, Android TV, Google TV, Samsung Smart TVs, LG Smart TVs, Apple TV, iPhones, iPads and computers. Player availability varies by device.",
   },
   {
-    question: "What is Catch-Up TV?",
+    question: "7. Which IPTV players work with a British IPTV subscription?",
     answer:
-      "Catch-Up TV allows viewers to access previously aired programs when the feature is available. This helps users watch content they may have missed during the original broadcast.",
+      "Popular IPTV players include TiviMate, IPTV Smarters Pro, IBO Player, VLC Media Player, IPTVX and Kodi. Choose a compatible application and enter your subscription credentials to get started.",
   },
   {
-    question: "Why do people prefer IPTV over traditional television?",
+    question: "8. How can I become an IPTV reseller in the UK?",
     answer:
-      "Many users appreciate IPTV because it provides flexible viewing options, access to multiple content categories, compatibility with different devices, and convenient streaming experiences.",
+      "Contact our team to enquire about available IPTV reseller packages, panel access and account requirements. We can provide information about the reseller options and the steps involved in getting started.",
   },
   {
-    question: "Can IPTV be used on Smart TVs?",
+    question: "9. What is an IPTV reseller panel?",
     answer:
-      "Yes. Many IPTV applications are compatible with Smart TVs, including Samsung Smart TVs, LG Smart TVs, Android TVs, and other supported platforms.",
+      "An IPTV reseller panel is a management dashboard that allows authorised resellers to manage customer accounts and subscription allocations. Its available features depend on the reseller package and provider.",
   },
   {
-    question: "Can IPTV be used while traveling?",
+    question: "10. What should I do if my UK IPTV is buffering or channels are not loading?",
     answer:
-      "Many viewers use IPTV while traveling because it can be accessed through compatible devices connected to the internet. Availability may vary depending on location and network conditions.",
+      "Check your internet connection, restart your streaming device and reopen your IPTV player. If IPTV buffering continues or channels remain unavailable, contact customer support for troubleshooting assistance.",
   },
   {
-    question: "What content is available through IPTV?",
+    question: "11. Why is my IPTV down or not working in the UK?",
     answer:
-      "Content often includes live television channels, sports coverage, movies, television series, documentaries, news programming, children's entertainment, and on-demand content.",
+      "IPTV may stop working because of internet problems, application errors, expired subscriptions or temporary service interruptions. Check your connection and account status before contacting support.",
   },
   {
-    question: "Is IPTV suitable for families?",
+    question: "12. Can I watch popular sports and leagues through IPTV UK?",
     answer:
-      "Many households choose IPTV because it offers diverse content categories that can appeal to different age groups and viewing preferences.",
+      "Available sports content depends on the channels included in your subscription and applicable broadcasting rights. Check the channel list for competitions such as the Premier League, Champions League, Formula 1, cricket and rugby.",
   },
   {
-    question: "How long does IPTV setup usually take?",
+    question: "13. Can I use free IPTV playlists with my subscription?",
     answer:
-      "The setup process is generally straightforward and can often be completed within a short period of time when users follow the provided installation instructions.",
+      "Free M3U playlists are available online, but their content, reliability and broadcasting permissions can vary. Use authorised playlists and the correct subscription details to access the content included in your service.",
   },
   {
-    question: "How can I test an IPTV service before subscribing?",
+    question: "14. How do I purchase a British IPTV subscription?",
     answer:
-      "Many providers offer trial options that allow users to evaluate compatibility, streaming quality, content availability, and overall performance before choosing a subscription plan.",
-  },
-  {
-    question: "What is the best IPTV UK service for sports fans?",
-    answer:
-      "Sports fans typically look for IPTV services that provide access to football, combat sports, motorsports, cricket, and other major sporting events while maintaining reliable streaming performance.",
-  },
-  {
-    question: "Can I try IPTV before purchasing a subscription?",
-    answer:
-      "Yes. Many IPTV providers offer trial options that allow viewers to test compatibility, streaming quality, and overall performance before choosing a subscription plan.",
-  },
-  {
-    question: "Does IPTV support HD and 4K streaming?",
-    answer:
-      "Many IPTV services support HD, Full HD, and 4K streaming where available. Video quality may depend on content availability, device compatibility, and internet performance.",
-  },
-  {
-    question: "What makes a good IPTV provider UK?",
-    answer:
-      "Viewers often consider streaming reliability, content variety, device compatibility, ease of setup, and customer support when evaluating IPTV providers.",
-  },
-  {
-    question: "Can IPTV be used on Fire TV Stick?",
-    answer:
-      "Yes. Fire TV Stick remains one of the most popular devices among IPTV users because of its simplicity, compatibility, and convenient streaming experience.",
-  },
-  {
-    question: "Is IPTV suitable for watching movies and TV series?",
-    answer:
-      "Many IPTV platforms include large entertainment libraries featuring movies, television series, documentaries, and family content alongside live television channels.",
-  },
-  {
-    question: "Why is IPTV becoming more popular in the United Kingdom?",
-    answer:
-      "Many viewers prefer IPTV because it offers greater flexibility, multi-device compatibility, access to live television, and a broad range of entertainment content from one platform.",
+      "Choose your preferred package, contact our team through the available ordering channel, and follow the payment instructions. Once your order is confirmed, you will receive your login details and setup guidance.",
   },
 ];
 

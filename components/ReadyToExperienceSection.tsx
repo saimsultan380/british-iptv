@@ -25,17 +25,16 @@ export default function ReadyToExperienceSection() {
           {/* Badge */}
           <span className="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-4 py-1.5 text-[11px] font-bold tracking-wider uppercase shadow-sm">
             <Crown className="h-4 w-4" style={{ color: RED }} fill="currentColor" />
-            <span style={{ color: RED }}>Premium IPTV UK</span>
+            <span style={{ color: RED }}>24-Hour Free Trial</span>
           </span>
 
           {/* Heading */}
           <h2
-            className="mt-5 text-[34px] sm:text-5xl lg:text-[56px] font-extrabold tracking-tight leading-[1.05]"
+            className="mt-5 text-[30px] sm:text-4xl lg:text-[48px] font-extrabold tracking-tight leading-[1.08]"
             style={{ color: NAVY }}
           >
-            Ready to Experience{" "}
-            <span style={{ color: RED }}>IPTV UK</span>
-            <span style={{ color: NAVY }}>?</span>
+            Try Brit IPTV with a{" "}
+            <span style={{ color: RED }}>24-Hour Free Trial</span> in the UK
           </h2>
 
           {/* Accent bars */}
@@ -47,21 +46,33 @@ export default function ReadyToExperienceSection() {
           {/* Paragraphs */}
           <div className="mt-5 space-y-4 text-[#343341] text-[13px] sm:text-[15px] leading-relaxed max-w-xl">
             <p>
-              Choosing the right IPTV provider is about more than channels alone.
-              It is about reliability, ease of use, compatibility, and overall
-              viewing experience.
+              Looking for the best IPTV provider in UK? Test British IPTV
+              before subscribing with our 24-hour IPTV UK free trial. Get
+              instant access and explore the service on your preferred compatible
+              device without an initial subscription commitment.
             </p>
-            <p>
-              Our IPTV UK service combines all of these elements into one
-              platform designed for modern entertainment.
-            </p>
-            <p>
-              Whether you want live television, sports coverage, movies, TV
-              series, or international content, you can access everything from a
-              single subscription. Explore the service, test compatibility with
-              your devices, and experience premium IPTV streaming before
-              subscribing.
-            </p>
+            <div>
+              <p className="font-bold mb-2" style={{ color: NAVY }}>
+                What You Get with Our Free Trial:
+              </p>
+              <ul className="space-y-1.5">
+                {[
+                  "24-hour IPTV free trial access",
+                  "Instant trial activation",
+                  "HD and 4K streaming options",
+                  "Multi-device compatibility",
+                  "Explore features before subscribing",
+                ].map((item) => (
+                  <li key={item} className="flex items-start gap-2.5">
+                    <span
+                      className="mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full"
+                      style={{ backgroundColor: RED }}
+                    />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
 
           {/* Buttons */}
@@ -90,7 +101,7 @@ export default function ReadyToExperienceSection() {
               style={{ color: NAVY }}
             >
               <Crown className="h-4 w-4 flex-shrink-0" style={{ color: RED }} />
-              Subscribe
+              Get Instant IPTV Access
             </motion.a>
           </div>
         </motion.div>

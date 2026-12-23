@@ -21,14 +21,12 @@ const NAVY = "#0B1E5C";
 const RED = "#D72C2C";
 
 const planFeatures = [
-  { icon: Star,              label: "Premium Entertainment Access" },
-  { icon: Trophy,            label: "Live Sports Coverage" },
-  { icon: Film,              label: "Movies & TV Series" },
-  { icon: LayoutList,        label: "IPTV EPG Support" },
-  { icon: MonitorSmartphone, label: "Multi-Device Compatibility" },
-  { icon: Zap,               label: "Fast Activation" },
-  { icon: Sliders,           label: "Flexible Viewing Options" },
-  { icon: Headphones,        label: "Customer Assistance" },
+  { icon: Star,              label: "Device supports the service" },
+  { icon: Trophy,            label: "Player accepts login method" },
+  { icon: Film,              label: "Channels load correctly" },
+  { icon: LayoutList,        label: "Picture quality expectations" },
+  { icon: Headphones,        label: "Support team installation help" },
+  { icon: MonitorSmartphone, label: "Compatible streaming apps" },
 ];
 
 export default function PremiumIPTVPlanSection() {
@@ -52,15 +50,15 @@ export default function PremiumIPTVPlanSection() {
               style={{ backgroundColor: RED }}
             >
               <Crown className="h-3.5 w-3.5" />
-              Premium Plan
+              IPTV Free Trial UK
             </span>
 
             {/* Title */}
             <h2
-              className="text-[28px] sm:text-4xl lg:text-[44px] font-extrabold tracking-tight leading-[1.12] mb-4"
+              className="text-[28px] sm:text-4xl lg:text-[42px] font-extrabold tracking-tight leading-[1.12] mb-4"
               style={{ color: NAVY }}
             >
-              Premium IPTV Subscription
+              IPTV Free Trial UK: Check Availability Before Ordering
             </h2>
 
             {/* Red accent line */}
@@ -70,8 +68,15 @@ export default function PremiumIPTVPlanSection() {
             />
 
             {/* Description */}
-            <p className="text-[#343341] text-[14px] sm:text-[15.5px] leading-relaxed mb-6 max-w-2xl">
-              Designed for viewers who want an enhanced entertainment experience with broader content access and premium viewing options.
+            <p className="text-[#343341] text-[14px] sm:text-[15.5px] leading-relaxed mb-4 max-w-2xl">
+              A free trial can help customers evaluate a service before choosing
+              a longer subscription. If you are searching for an IPTV free trial
+              UK, IPTV UK free trial or instant free trial IPTV, contact Brit
+              IPTV to ask whether trial access is currently available.
+            </p>
+            <p className="text-[#343341] text-[13.5px] sm:text-[14.5px] font-semibold mb-5 max-w-2xl">
+              Before choosing a subscription, you should check (trial availability,
+              duration, and eligibility may vary):
             </p>
 
             {/* Features list */}
@@ -109,7 +114,7 @@ export default function PremiumIPTVPlanSection() {
                 className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-2xl px-8 py-4 text-[13.5px] sm:text-[14.5px] font-bold text-white shadow-lg shadow-red-500/20 transition-all hover:opacity-95"
                 style={{ backgroundColor: RED }}
               >
-                <span>Choose Premium IPTV Subscription</span>
+                <span>Enquire About UK IPTV Free Trial Availability</span>
                 <ArrowRight className="h-4.5 w-4.5" />
               </motion.a>
             </div>

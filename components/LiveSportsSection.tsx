@@ -15,31 +15,55 @@ type SportCard = {
 
 const cards: SportCard[] = [
   {
-    title: "Football Coverage",
-    desc: "Football remains one of the most watched categories among IPTV users. Viewers often look for access to domestic leagues, international competitions, and major tournaments throughout the year.",
-    listTitle: "Popular football competitions include:",
+    title: "Football",
+    desc: "Follow major domestic leagues, European tournaments and international competitions across the football calendar.",
     list: [
-      "Premier League",
+      "English Premier League",
+      "EFL Championship",
+      "FA Cup",
       "UEFA Champions League",
       "UEFA Europa League",
-      "International Football",
-      "FIFA World Cup Events",
-      "Domestic Cup Competitions",
+      "UEFA Conference League",
+      "La Liga & Bundesliga",
+      "Serie A & Ligue 1",
+      "Scottish Premiership",
+      "FIFA World Cup & Euro",
+      "Copa América & Friendlies",
     ],
   },
   {
-    title: "Combat Sports & PPV Events",
-    desc: "Many users choose IPTV because they enjoy access to major sporting events and premium broadcasts.",
-    listTitle: "Popular categories include:",
-    list: ["UFC", "Boxing", "MMA Events", "PPV Sports", "Championship Fights"],
+    title: "Cricket",
+    desc: "Stay connected to international cricket series, test matches and global T20 franchise leagues.",
+    list: [
+      "ICC Cricket World Cup",
+      "ICC T20 World Cup",
+      "ICC Champions Trophy",
+      "The Ashes",
+      "Indian Premier League (IPL)",
+      "Pakistan Super League (PSL)",
+    ],
   },
   {
-    title: "Formula 1 & Motorsport",
-    desc: "Motorsport fans can follow races, qualifying sessions, and major racing events through compatible sports channels available within IPTV packages.",
+    title: "Rugby",
+    desc: "Watch international rugby championships and domestic club competitions.",
+    list: [
+      "Six Nations Championship",
+      "Rugby World Cup",
+      "Premiership Rugby",
+      "United Rugby Championship",
+    ],
   },
   {
-    title: "Cricket & International Sports",
-    desc: "Cricket continues to attract viewers worldwide. IPTV allows fans to stay connected to international matches, tournaments, and seasonal competitions.",
+    title: "Motorsports & Other Sports",
+    desc: "Follow live racing, tennis grand slams, combat sports and global basketball.",
+    list: [
+      "Formula 1, MotoGP & Moto2",
+      "World Rally Championship",
+      "Tennis: Wimbledon, US & Australian Open",
+      "Golf",
+      "Boxing & UFC / MMA",
+      "Basketball / NBA",
+    ],
   },
 ];
 
@@ -55,7 +79,8 @@ export default function LiveSportsSection() {
         className="text-[30px] sm:text-4xl lg:text-[44px] font-extrabold tracking-tight leading-[1.12]"
         style={{ color: NAVY }}
       >
-        Watch Live Sports with <span style={{ color: RED }}>IPTV UK</span>
+        Explore Popular Sports and Leagues with{" "}
+        <span style={{ color: RED }}>Brit IPTV UK Streaming</span>
       </motion.h2>
 
       <motion.div
@@ -66,15 +91,9 @@ export default function LiveSportsSection() {
         className="mt-4 sm:mt-5 space-y-4 text-[#343341] text-[13px] sm:text-[15px] leading-relaxed max-w-4xl"
       >
         <p>
-          Sports fans expect reliable access to live events, high-quality
-          streaming, and broad coverage across multiple competitions. Our IPTV
-          UK service is designed to help viewers enjoy sports from around the
-          world without constantly switching between different platforms.
-        </p>
-        <p>
-          Whether you follow football, motorsports, combat sports, cricket, or
-          international tournaments, IPTV provides convenient access to a wide
-          variety of sports content in one place.
+          Enjoy a wide range of sporting entertainment through compatible IPTV
+          packages. Explore popular sports, major competitions and well-known
+          leagues followed by fans across the UK.
         </p>
       </motion.div>
 

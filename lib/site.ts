@@ -12,10 +12,10 @@ export const SITE_ALTERNATE_NAMES = [
 ] as const;
 
 export const DEFAULT_TITLE =
-  "IPTV UK – Premium IPTV Subscription for Live TV & Sports";
+  "British IPTV: Buy IPTV UK & United Kingdom IPTV at 77% Off";
 
 export const DEFAULT_DESCRIPTION =
-  "Explore a premium IPTV UK service for live TV, sports, movies and popular series. Compare flexible plans, request a 24-hour trial and get setup support.";
+  "Buy British IPTV from Us. Explore UK IPTV streaming, 4K UK IPTV entertainment & affordable IPTV subscription UK plans. Start your 24-hour free IPTV trial";
 
 /** Site logo in header/footer (transparent). Google schema uses white-bg version. */
 export const SITE_LOGO_PATH = "/logo-schema.png";

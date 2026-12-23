@@ -37,48 +37,56 @@ export default function SubscriptionCTASection() {
             className="text-[24px] sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-5 sm:mb-6 max-w-3xl"
             style={{ color: NAVY }}
           >
-            Start Your <span style={{ color: RED }}>IPTV Subscription</span> Today
+            Ready to Choose Your{" "}
+            <span style={{ color: RED }}>British IPTV</span> Subscription?
           </h2>
 
           <div className="space-y-3 sm:space-y-4 text-[#343341] text-[13px] sm:text-[16px] leading-relaxed max-w-2xl mb-7 sm:mb-9">
             <p>
-              Choosing the right IPTV Subscription UK service is about more than simply
-              accessing channels. Modern viewers want flexibility, convenience, quality,
-              and a viewing experience that fits their lifestyle.
+              Get started with a Brit IPTV subscription that suits your budget
+              and viewing needs. Choose from flexible 1, 3, 6 and 12-month IPTV
+              UK plans, with access to available live TV, sports, movies and
+              series on compatible devices.
             </p>
             <p>
-              Whether you enjoy live sports, blockbuster movies, television series,
-              international channels, documentaries, or family entertainment, IPTV
-              provides a modern solution designed around today's streaming habits.
-            </p>
-            <p>
-              With a 24-hour free trial, easy setup, broad device compatibility, and
-              flexible subscription options, getting started has never been easier.
+              Choose the 12-month plan for just £70 and save £110 compared with
+              twelve separate monthly subscriptions. Get your British IPTV
+              subscription today and follow our simple installation guide to
+              get started.
             </p>
           </div>
 
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+          <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3">
             <motion.a
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.97 }}
-              href="/contact/"
+              href="#comparison"
               className="inline-flex h-12 items-center justify-center gap-2 rounded-xl px-7 sm:px-9 text-[13px] sm:text-sm font-bold text-white shadow-[0_10px_28px_rgba(215,44,44,0.28)] transition-shadow hover:shadow-[0_14px_36px_rgba(215,44,44,0.38)] whitespace-nowrap"
               style={{ backgroundColor: RED }}
             >
-              Start Your IPTV Subscription UK Free Trial
+              Choose Your IPTV Subscription
               <ChevronRight className="h-4 w-4 text-white" />
             </motion.a>
             <motion.a
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.97 }}
-              href={`https://wa.me/${phoneNumber}?text=${encodeURIComponent("Hi, I want to subscribe to IPTV Subscription UK and get instant access today")}`}
+              href="/installation-guide/"
+              className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-zinc-200 bg-white px-7 sm:px-9 text-[13px] sm:text-sm font-bold transition-colors hover:bg-zinc-50 whitespace-nowrap"
+              style={{ color: NAVY }}
+            >
+              View IPTV Installation Guide
+            </motion.a>
+            <motion.a
+              whileHover={{ scale: 1.03 }}
+              whileTap={{ scale: 0.97 }}
+              href={`https://wa.me/${phoneNumber}?text=${encodeURIComponent("Hi, I need support with my Brit IPTV subscription")}`}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-zinc-200 bg-white px-7 sm:px-9 text-[13px] sm:text-sm font-bold transition-colors hover:bg-zinc-50 whitespace-nowrap"
               style={{ color: NAVY }}
             >
               <MessageCircle className="h-4 w-4 text-green-500" />
-              Get Instant Access Today
+              Contact Our Support Team
             </motion.a>
           </div>
         </div>

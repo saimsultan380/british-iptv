@@ -30,40 +30,40 @@ type TipCard = {
 const tips: TipCard[] = [
   {
     num: "01",
-    title: "Use a Reliable Internet Connection",
+    title: "IPTV M3U Setup UK",
     description:
-      "A stable internet connection helps reduce interruptions and improves overall streaming quality.",
+      "Open your IPTV player, choose Add Playlist → M3U Playlist, name it Brit IPTV, paste your complete M3U URL and save.",
     icon: Globe,
     accent: "check",
   },
   {
     num: "02",
-    title: "Keep Your IPTV Application Updated",
+    title: "How to Add an IPTV TV Guide (EPG)",
     description:
-      "Installing the latest version of your IPTV player helps maintain compatibility and performance.",
-    icon: RefreshCw,
-    accent: "up",
-  },
-  {
-    num: "03",
-    title: "Use Supported IPTV Applications",
-    description:
-      "For the best experience, use the recommended IPTV applications listed in this guide for your specific device.",
+      "In your player settings, open EPG / TV Guide, select Add EPG Source, paste the supplied EPG URL and update the guide.",
     icon: MonitorPlay,
   },
   {
-    num: "04",
-    title: "Enter Your Account Details Carefully",
+    num: "03",
+    title: "How to Use Xtream Codes Login",
     description:
-      "Double-check your IPTV login details before completing setup to avoid unnecessary activation issues.",
+      "Choose Xtream Codes API / Login and enter your Server URL (with port), Username and Password. Keep your details private.",
     icon: UserCheck,
     accent: "check",
   },
   {
-    num: "05",
-    title: "Contact Support If You Need Assistance",
+    num: "04",
+    title: "M3U Playlist vs Xtream Codes",
     description:
-      "If you are unsure about any installation step, our technical support team is available to help guide you through the process.",
+      "M3U uses one full URL; Xtream Codes uses three fields and often loads your EPG automatically—easier with a TV remote.",
+    icon: RefreshCw,
+    accent: "up",
+  },
+  {
+    num: "05",
+    title: "Update Your Playlist & Player",
+    description:
+      "Select Refresh/Update Playlist, update EPG and app store updates regularly. Avoid deleting playlists without saving logins.",
     icon: Headphones,
   },
 ];
@@ -191,18 +191,18 @@ export default function InstallationTipsSection() {
           className="text-[9px] sm:text-xs font-bold tracking-[0.2em] uppercase mb-2 sm:mb-3 block"
           style={{ color: RED }}
         >
-          Helpful Guide
+          M3U, EPG &amp; Xtream Codes
         </span>
         <h2
           className="text-[19px] sm:text-[34px] lg:text-[38px] font-extrabold tracking-tight leading-[1.2] sm:leading-[1.15] mb-2 sm:mb-4"
           style={{ color: NAVY }}
         >
-          IPTV Installation Tips for the{" "}
-          <span style={{ color: RED }}>Best Streaming</span> Experience
+          IPTV M3U, EPG &amp;{" "}
+          <span style={{ color: RED }}>Xtream Codes</span> Setup Guide
         </h2>
         <p className="text-[#343341] text-[11px] sm:text-[14px] leading-snug sm:leading-relaxed px-1">
-          Following a few simple recommendations can help you enjoy a smoother
-          IPTV experience from the beginning.
+          Choose the installation method that matches the details you receive
+          with your Brit IPTV subscription.
         </p>
       </motion.div>
 
@@ -231,11 +231,13 @@ export default function InstallationTipsSection() {
               className="text-[12.5px] sm:text-[15px] font-extrabold mb-0.5 sm:mb-1"
               style={{ color: RED }}
             >
-              Need Help?
+              How to Get Help With British IPTV Installation
             </p>
             <p className="text-[#343341] text-[10.5px] sm:text-[13px] leading-snug sm:leading-relaxed line-clamp-2 sm:line-clamp-none">
-              Our technical support team is available 24/7 to assist you with
-              any setup or activation issues.
+              Need help installing an IPTV player or connecting your Brit IPTV
+              subscription? Share your device model, player name, login method
+              and any error message (never share your password or full URL
+              publicly).
             </p>
           </div>
         </div>
@@ -252,18 +254,16 @@ export default function InstallationTipsSection() {
             className="inline-flex h-9 sm:h-11 items-center justify-center gap-1.5 sm:gap-2 rounded-lg border border-zinc-300 bg-white px-2.5 sm:px-5 text-[10px] sm:text-[13px] font-bold text-zinc-800 hover:bg-zinc-50 transition-colors"
           >
             <MessageCircle className="h-3.5 w-3.5 sm:h-4 sm:w-4 shrink-0" style={{ color: NAVY }} />
-            <span className="truncate">Contact Support</span>
+            <span className="truncate">Contact IPTV Support</span>
           </motion.a>
           <motion.a
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
-            href={trialHref}
-            target="_blank"
-            rel="noopener noreferrer"
+            href="/contact/"
             className="inline-flex h-9 sm:h-11 items-center justify-center gap-1.5 sm:gap-2 rounded-lg px-2.5 sm:px-5 text-[10px] sm:text-[13px] font-bold text-white shadow-md shadow-red-500/20 transition-colors"
             style={{ backgroundColor: RED }}
           >
-            <span className="truncate">Start Free Trial</span>
+            <span className="truncate">Get Installation Help</span>
             <ArrowRight className="h-3.5 w-3.5 sm:h-4 sm:w-4 shrink-0" />
           </motion.a>
         </div>

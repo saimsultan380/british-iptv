@@ -3,9 +3,9 @@ import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import InstallationGuideClient from "./InstallationGuideClient";
 
 export const metadata = pageMetadata({
-  title: "IPTV Installation Guide UK – Firestick, Smart TV & More",
+  title: "British IPTV Installation: How to Set Up IPTV UK in Minutes",
   description:
-    "Follow our IPTV Installation Guide for Firestick, Android, Smart TVs, Apple devices, Windows and Mac, with clear steps and setup assistance.",
+    "Install British IPTV on Firestick, Smart TV, Android & more devices. Follow our IPTV UK setup guide for M3U playlists, Xtream Codes login & easy installation",
   path: "/installation-guide/",
 });
 

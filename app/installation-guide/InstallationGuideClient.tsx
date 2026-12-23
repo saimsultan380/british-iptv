@@ -44,8 +44,8 @@ export default function InstallationGuideClient() {
                 className="text-[28px] sm:text-[36px] lg:text-[38px] font-extrabold tracking-tight leading-[1.1] mb-5"
                 style={{ color: NAVY }}
               >
-                <span style={{ color: RED }}>IPTV</span> Installation Guide UK
-                &ndash; Setup for Firestick, Android, Smart TVs &amp; More
+                <span style={{ color: RED }}>British IPTV</span> Installation:
+                How to Set Up IPTV UK on All Compatible Devices in Minutes
               </SkewedTextReveal>
 
               <motion.div
@@ -55,42 +55,54 @@ export default function InstallationGuideClient() {
                 className="space-y-3 text-[#343341] text-[12.5px] sm:text-[13px] leading-relaxed mb-7"
               >
                 <p>
-                  Setting up your IPTV service should be simple, whether you are
-                  using a Smart TV, Fire TV Stick, Android TV, Apple TV,
-                  smartphone, tablet, Windows PC, or another compatible device.
-                  This IPTV Installation Guide provides clear setup instructions
-                  to help you activate your subscription and start streaming as
-                  quickly as possible.
+                  Install Brit IPTV on your favourite devices with our simple,
+                  step-by-step UK IPTV setup guide. Whether you watch TV on an
+                  Amazon Firestick, Samsung Smart TV, Android TV, iPhone or
+                  another compatible device, follow the instructions below to
+                  set up your IPTV subscription.
                 </p>
                 <p>
-                  Our IPTV UK Setup Guide is designed for both beginners and
-                  experienced users. Each installation method follows the
-                  recommended process for the specific device, making it easier
-                  to configure your IPTV service without unnecessary
-                  complications.
+                  Our British IPTV installation guide explains how to download
+                  IPTV apps, enter your Xtream Codes login details, add an M3U
+                  playlist and start watching live TV, movies and series.
                 </p>
                 <p>
-                  Whether you are installing IPTV for the first time or setting
-                  up your subscription on a new device, this guide covers the
-                  supported platforms and explains how to begin streaming in just
-                  a few simple steps.
+                  New to IPTV UK? You do not need advanced technical knowledge
+                  to install an IPTV player. Simply choose your device, install
+                  a compatible app, and connect your subscription using the
+                  login details provided by Brit IPTV.
                 </p>
               </motion.div>
 
               {/* CTA row */}
-              <motion.a
-                initial={{ opacity: 0, y: 14 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.65, delay: 0.22 }}
-                whileHover={{ scale: 1.02 }}
-                whileTap={{ scale: 0.98 }}
-                href="#installation-tabs"
-                className="inline-flex items-center gap-3 w-full sm:w-fit rounded-xl border border-zinc-200 bg-white px-5 py-3.5 text-[12.5px] sm:text-[13.5px] font-bold text-zinc-800 hover:bg-zinc-50 transition-all shadow-sm"
-              >
-                <Settings className="h-5 w-5 flex-shrink-0" style={{ color: NAVY }} />
-                <span>Select Your Device and Start Your IPTV Setup</span>
-                <ArrowRight className="h-4 w-4 flex-shrink-0" style={{ color: RED }} />
-              </motion.a>
+              <div className="flex flex-wrap items-center gap-3">
+                <motion.a
+                  initial={{ opacity: 0, y: 14 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.65, delay: 0.22 }}
+                  whileHover={{ scale: 1.02 }}
+                  whileTap={{ scale: 0.98 }}
+                  href="#installation-tabs"
+                  className="inline-flex items-center gap-3 w-full sm:w-fit rounded-xl border border-zinc-200 bg-white px-5 py-3.5 text-[12.5px] sm:text-[13.5px] font-bold text-zinc-800 hover:bg-zinc-50 transition-all shadow-sm"
+                >
+                  <Settings className="h-5 w-5 flex-shrink-0" style={{ color: NAVY }} />
+                  <span>Get British IPTV Setup Help</span>
+                  <ArrowRight className="h-4 w-4 flex-shrink-0" style={{ color: RED }} />
+                </motion.a>
+                <motion.a
+                  initial={{ opacity: 0, y: 14 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.65, delay: 0.26 }}
+                  whileHover={{ scale: 1.02 }}
+                  whileTap={{ scale: 0.98 }}
+                  href="/subscription-plans/"
+                  className="inline-flex items-center gap-2 w-full sm:w-fit rounded-xl px-5 py-3.5 text-[12.5px] sm:text-[13.5px] font-bold text-white transition-all shadow-sm"
+                  style={{ backgroundColor: RED }}
+                >
+                  <span>Explore IPTV Plans</span>
+                  <ArrowRight className="h-4 w-4 flex-shrink-0" />
+                </motion.a>
+              </div>
             </div>
 
             {/* RIGHT: UK map image */}

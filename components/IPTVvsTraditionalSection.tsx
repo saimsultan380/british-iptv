@@ -83,25 +83,29 @@ export default function IPTVvsTraditionalSection() {
             className="text-[10px] sm:text-xs font-bold tracking-widest uppercase mb-3"
             style={{ color: RED }}
           >
-            IPTV UK COMPARISON
+            Compare Brit IPTV Prices
           </span>
           <h2 className="text-[26px] sm:text-4xl lg:text-[42px] font-extrabold tracking-tight leading-[1.12]">
-            <span style={{ color: NAVY }}>IPTV Subscription UK vs </span>
-            <br className="hidden sm:block" />
-            <span style={{ color: NAVY }}>Traditional TV &ndash; </span>
-            <br className="hidden sm:block" />
-            <span style={{ color: RED }}>Which Is Better for Modern Viewers?</span>
+            <span style={{ color: NAVY }}>Cheap IPTV UK Subscription: </span>
+            <span style={{ color: RED }}>Compare Prices and Save More</span>
           </h2>
 
           <div className="mt-5 space-y-4 text-[#343341] text-[13.5px] sm:text-[15px] leading-relaxed">
             <p>
-              The way people consume entertainment has changed dramatically. Traditional television services once dominated the market, but many viewers now prefer IPTV subscriptions because they provide greater flexibility and more viewing options.
+              The total subscription price matters when comparing cheap IPTV UK
+              packages. Brit IPTV offers four options, starting at £15, with
+              lower monthly equivalents on longer plans.
             </p>
             <p>
-              Instead of being restricted to a television connected through cable or satellite equipment, IPTV allows viewers to access entertainment through internet-connected devices.
+              The 12-month subscription costs £70, compared with £180 for twelve
+              individual monthly packages. This means you save £110 by choosing
+              the annual option. If you prefer a smaller initial payment, the
+              three-month package costs £25, while the six-month option costs
+              £40.
             </p>
             <p className="font-semibold" style={{ color: NAVY }}>
-              For many modern viewers, IPTV offers a more flexible and convenient entertainment experience compared to traditional television services.
+              Choose your package according to how long you intend to use the
+              service.
             </p>
           </div>
 
@@ -110,23 +114,23 @@ export default function IPTVvsTraditionalSection() {
             <motion.a
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              href="/contact/"
+              href="#comparison"
               className="inline-flex h-12 items-center gap-2 rounded-[6px] px-6 text-[13px] sm:text-sm font-bold text-white shadow-lg shadow-red-500/20 transition-colors"
               style={{ backgroundColor: RED }}
             >
-              <span>Start Free Trial</span>
+              <span>Compare IPTV UK Prices</span>
               <ArrowRight className="h-4 w-4" />
             </motion.a>
 
             <motion.a
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              href="#comparison"
+              href="/contact/"
               className="inline-flex h-12 items-center gap-2 rounded-[6px] border bg-white px-6 text-[13px] sm:text-sm font-bold transition-colors hover:bg-red-50"
               style={{ borderColor: RED, color: RED }}
             >
               <FileText className="h-4 w-4" />
-              <span>View Plans</span>
+              <span>Start Free Trial</span>
             </motion.a>
 
             <motion.a
@@ -137,7 +141,7 @@ export default function IPTVvsTraditionalSection() {
               style={{ borderColor: "#cbd5e1", color: NAVY }}
             >
               <Wrench className="h-4 w-4" />
-              <span>How IPTV Works</span>
+              <span>Installation Guide</span>
             </motion.a>
           </div>
         </motion.div>

@@ -37,41 +37,52 @@ const devices: Device[] = [
   {
     icon: Tv,
     title: "Smart TVs",
-    desc: "Many users prefer IPTV on Smart TVs because of the larger screen and simple viewing experience.",
-    listTitle: "Supported options commonly include:",
-    list: ["Samsung Smart TV", "LG Smart TV", "Android Smart TV"],
+    desc: "Stream directly on your television using popular Smart TV IPTV apps.",
+    listTitle: "Recommended players:",
+    list: [
+      "Samsung Smart TV: IBO Player, Smart IPTV, SET IPTV",
+      "LG Smart TV: IBO Player, Smart IPTV, SET IPTV",
+      "Hisense Smart TV: Compatible VIDAA IPTV players, IBO Player (supported models)",
+    ],
   },
   {
     badge: "tv",
-    title: "Apple TV & Android TV",
-    desc: "Apple TV and Android TV offer a premium viewing experience and support IPTV applications designed for modern streaming.",
+    title: "Apple TV, iPhone & iPad",
+    desc: "Apple TV (IPTVX, iPlayTV, Smarters Player Lite), iPhone & iPad (Smarters Player Lite, GSE Smart IPTV, IPTVX).",
     highlight: true,
   },
   {
     icon: Cast,
-    title: "Fire TV Stick",
-    desc: "Fire TV Stick remains one of the most popular streaming devices among IPTV users.",
-    listTitle: "Benefits include:",
+    title: "Firestick, Android TV & Google TV",
+    desc: "Popular streaming sticks and Android-powered TV devices.",
+    listTitle: "Recommended players:",
     list: [
-      "Easy setup",
-      "User-friendly navigation",
-      "Convenient remote control",
-      "Reliable streaming experience",
+      "Amazon Firestick / Fire TV: IPTV Smarters Pro, TiviMate, IBO Player",
+      "Android TV: TiviMate, IPTV Smarters Pro, OTT Navigator",
+      "Google TV / Chromecast: TiviMate, IPTV Smarters Pro, VLC",
+      "Android TV Boxes: TiviMate, XCIPTV, IPTV Smarters Pro",
     ],
   },
   {
     icon: TabletSmartphone,
-    title: "Smartphones & Tablets",
-    listTitle: "Watch IPTV content on:",
-    list: ["Android Phones", "Android Tablets", "iPhone", "iPad"],
-    note: "This flexibility allows users to enjoy entertainment wherever internet access is available.",
+    title: "IPTV Boxes & Roku Devices",
+    listTitle: "Supported hardware & players:",
+    list: [
+      "MAG IPTV Boxes: Built-in MAG Portal",
+      "Formuler Boxes: MYTVOnline",
+      "BuzzTV Boxes: Built-in BuzzTV Player",
+      "Roku Devices: Limited native IPTV player options; check available Roku channels",
+    ],
   },
   {
     icon: Laptop,
     title: "Windows & Mac Computers",
-    desc: "Users can also access IPTV content through compatible applications on desktop and laptop devices.",
-    listTitle: "Supported platforms commonly include:",
-    list: ["Windows PCs", "Mac Computers", "Laptops", "Desktop Systems"],
+    desc: "Enjoy United Kingdom IPTV on your desktop or laptop.",
+    listTitle: "Recommended players:",
+    list: [
+      "Windows PC / Laptop: VLC Media Player, Kodi, IPTV Smarters",
+      "MacBook / iMac: VLC Media Player, Kodi, IPTVX",
+    ],
   },
 ];
 
@@ -94,20 +105,20 @@ export default function CompatibleDevicesSection() {
                 className="text-[28px] sm:text-4xl lg:text-[40px] font-extrabold tracking-tight leading-[1.12]"
                 style={{ color: NAVY }}
               >
-                IPTV Subscription Compatible with{" "}
-                <span style={{ color: RED }}>All Popular Devices</span>
+                Enjoy IPTV UK on Your Favourite Devices with{" "}
+                <span style={{ color: RED }}>Compatible IPTV Players</span>
               </h2>
 
               <div className="mt-4 sm:mt-5 space-y-4 text-[#343341] text-[13px] sm:text-[15px] leading-relaxed">
                 <p>
-                  One of the biggest advantages of IPTV is flexibility. Instead
-                  of being restricted to a single television, viewers can enjoy
-                  content across a variety of compatible devices.
+                  Watch your favourite content with Brit IPTV on a range of
+                  popular streaming devices. Choose a compatible IPTV player for
+                  your screen, enter your subscription details and enjoy
+                  convenient streaming at home or on the go.
                 </p>
                 <p>
-                  Whether you prefer watching on a large screen at home or
-                  streaming content while traveling, IPTV adapts to your
-                  viewing habits.
+                  Whether you use a Firestick, Smart TV, Android device or Apple
+                  product, find a suitable player for your setup.
                 </p>
               </div>
 
@@ -278,15 +289,15 @@ export default function CompatibleDevicesSection() {
             <motion.a
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              href="/contact/"
+              href="/installation-guide/"
               className="group inline-flex items-center justify-center gap-2 rounded-xl px-8 py-4 text-sm font-bold text-white shadow-[0_10px_28px_rgba(215,44,44,0.28)] transition-shadow hover:shadow-[0_14px_36px_rgba(215,44,44,0.38)]"
               style={{ backgroundColor: RED }}
             >
-              Stream IPTV on the Devices You Already Use
+              View IPTV Installation Guide
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </motion.a>
             <p className="text-[#343341] text-xs sm:text-sm font-medium">
-              Enjoy flexibility without needing specialized hardware.
+              United Kingdom IPTV Device Compatibility and Recommended Players
             </p>
           </motion.div>
         </div>

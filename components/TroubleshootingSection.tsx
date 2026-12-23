@@ -29,58 +29,65 @@ type ProblemCard = {
 
 const problems: ProblemCard[] = [
   {
-    title: "Incorrect Login Details",
+    title: "Login & Playlist Issues",
     paragraphs: [
-      "If your IPTV application displays an authentication or login error, carefully check that your username, password, Portal URL, or activation details have been entered exactly as provided.",
-      "If the issue continues, contact our support team to confirm your account information.",
+      "Quick fixes for account and playlist errors:",
+    ],
+    bullets: [
+      "IPTV login failed: Check your username, password and server URL.",
+      "Invalid M3U playlist: Copy the complete playlist URL again and remove extra spaces.",
+      "Incorrect MAC address: Check the address displayed in your IPTV player and confirm its registration.",
+      "Subscription expired: Contact Brit IPTV to check your account status.",
     ],
     icon: Lock,
     badge: "alert",
   },
   {
-    title: "IPTV App Is Not Loading",
-    paragraphs: ["If the IPTV application does not open correctly:"],
+    title: "App Download & Crashing",
+    paragraphs: [
+      "Resolve app installation or stability issues:",
+    ],
     bullets: [
-      "Restart your device.",
-      "Confirm that the application is fully installed.",
-      "Check that your internet connection is active.",
-      "Make sure you are using the recommended IPTV application for your device.",
+      "IPTV app not downloading: Check your internet connection and available device storage.",
+      "IPTV app keeps crashing: Update the app, restart your device and clear the app cache where available.",
+      "IPTV app not found: Check your device model, app store region and operating system compatibility.",
     ],
     icon: Tv,
     badge: "x",
   },
   {
-    title: "Buffering or Playback Interruptions",
+    title: "How to Fix IPTV Buffering After Installation",
     paragraphs: [
-      "Streaming quality depends on both your internet connection and device performance.",
-      "To improve playback:",
+      "If your channels load but frequently pause or freeze:",
     ],
     bullets: [
-      "Use a stable internet connection.",
-      "Close unnecessary background applications.",
-      "Restart your streaming device if needed.",
-      "Verify that your network is performing normally.",
+      "Restart your streaming device and internet router.",
+      "Move your device closer to the Wi-Fi router or use Ethernet.",
+      "Close unnecessary background apps.",
+      "Reduce the streaming quality if your connection is unstable.",
+      "Update your IPTV player and check if one or all channels are affected.",
     ],
     icon: Loader,
     badge: "loading",
   },
   {
-    title: "No Channels or Content Appearing",
-    paragraphs: ["If channels or content do not load:"],
+    title: "Channels, EPG & Playback",
+    paragraphs: [
+      "Fix missing channels, TV guide, or video playback:",
+    ],
     bullets: [
-      "Confirm your IPTV account is active.",
-      "Refresh the application if supported.",
-      "Restart the IPTV player.",
-      "Contact support if activation needs to be verified.",
+      "No channels available: Refresh the playlist and check your subscription status.",
+      "TV guide not showing: Update the EPG or add the supplied programme guide URL.",
+      "Black screen with sound: Try another supported video player or decoder setting.",
     ],
     icon: PlaySquare,
     badge: "alert",
   },
   {
-    title: "Device Activation Required",
+    title: "Contact Brit IPTV Support",
     paragraphs: [
-      "Some IPTV applications require a Device ID, MAC Address, or activation code before streaming begins.",
-      "Simply send the requested information to our support team and we will complete the activation process for your device.",
+      "If only one channel fails to play, contact support with the channel name and a description of the problem.",
+      "Do not share your password or full playlist URL in public messages.",
     ],
     icon: CreditCard,
     badge: "check",
@@ -205,14 +212,13 @@ export default function TroubleshootingSection() {
           className="text-[26px] sm:text-[34px] lg:text-[38px] font-extrabold tracking-tight leading-[1.15] mb-4"
           style={{ color: NAVY }}
         >
-          Common IPTV Installation Problems &{" "}
-          <span style={{ color: RED }}>Simple Solutions</span>
+          Common IPTV Installation Problems and{" "}
+          <span style={{ color: RED }}>How to Fix Them</span>
         </h2>
         <p className="text-[#343341] text-[13px] sm:text-[14px] leading-relaxed">
-          Most IPTV installations are completed within a few minutes. However,
-          depending on the device, application, or internet connection, you may
-          occasionally encounter setup issues. The good news is that most
-          problems can be resolved quickly by checking a few common settings.
+          If your IPTV player fails to load or your channels do not appear, use
+          the following troubleshooting tips to resolve common setup and
+          buffering issues quickly.
         </p>
       </motion.div>
 

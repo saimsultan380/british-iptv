@@ -3,9 +3,9 @@ import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import SubscriptionPlansClient from "./SubscriptionPlansClient";
 
 export const metadata = pageMetadata({
-  title: "IPTV Subscription UK – Flexible Plans, Sports & Movies",
+  title: "British IPTV Subscription - Buy UK IPTV Subscription 77% Off",
   description:
-    "Compare IPTV Subscription UK plans for live TV, sports, movies and series. Choose your duration, check connection options and request a 24-hour trial.",
+    "Get your British IPTV subscription with flexible UK IPTV plans from £15. Enjoy live TV, sports, movies & series, with savings of £110 on a 12-month IPTV plan",
   path: "/subscription-plans/",
 });
 

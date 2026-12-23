@@ -8,6 +8,9 @@ import {
   MonitorSmartphone,
   Settings2,
   Gift,
+  Headphones,
+  BadgePoundSterling,
+  MessageCircle,
   ArrowRight,
 } from "lucide-react";
 import { motion } from "framer-motion";
@@ -17,38 +20,50 @@ const RED = "#D72C2C";
 
 const features = [
   {
-    icon: <Zap className="h-5 w-5" />,
-    title: "Instant Activation",
-    desc: "Get started within minutes. Once your account is activated, you can access live channels, movies, and TV series without complicated installation processes.",
+    icon: <LibraryBig className="h-5 w-5" />,
+    title: "1. Extensive British and International Content",
+    desc: "Explore a wide selection of British and international entertainment with an IPTV subscription designed for different viewing preferences.",
   },
   {
     icon: <Sparkles className="h-5 w-5" />,
-    title: "Premium Streaming Quality",
-    desc: "Enjoy content in HD, Full HD, and 4K quality where available. Our platform is optimized to provide a smooth viewing experience across supported devices.",
-  },
-  {
-    icon: <LibraryBig className="h-5 w-5" />,
-    title: "Huge Entertainment Library",
-    desc: "Access a large collection of live TV channels, sports coverage, movies, documentaries, children's programming, and on-demand entertainment.",
+    title: "2. HD, Full HD and 4K IPTV Streaming",
+    desc: "Enjoy clear picture quality with HD, Full HD and 4K IPTV streaming on supported devices and available content.",
   },
   {
     icon: <MonitorSmartphone className="h-5 w-5" />,
-    title: "Compatible With Popular Devices",
-    desc: "Watch IPTV UK on Smart TVs, Fire TV Stick, Android TV, Apple TV, smartphones, tablets, Windows PCs, and Mac devices.",
+    title: "3. Compatible with Popular Streaming Devices",
+    desc: "Access your UK IPTV subscription through Firestick, Android TV, Smart TVs, Apple devices, smartphones and compatible tablets.",
   },
   {
-    icon: <Settings2 className="h-5 w-5" />,
-    title: "Easy Setup",
-    desc: "Our step-by-step setup process helps both beginners and experienced users get connected quickly.",
+    icon: <Zap className="h-5 w-5" />,
+    title: "4. Flexible IPTV Subscription Packages",
+    desc: "Choose 1, 3, 6 or 12-month British IPTV plans according to your budget and preferred subscription duration.",
   },
   {
     icon: <Gift className="h-5 w-5" />,
-    title: "24-Hour Free Trial",
-    desc: "We offer a free trial so you can evaluate streaming quality, channel availability, and overall performance before subscribing.",
+    title: "5. 24-Hour IPTV Free Trial",
+    desc: "Test our IPTV UK service for 24 hours before purchasing and explore its features on your compatible device.",
+  },
+  {
+    icon: <Settings2 className="h-5 w-5" />,
+    title: "6. Simple Setup and Quick Activation",
+    desc: "Get started with your IPTV subscription through straightforward setup instructions and account activation assistance.",
+  },
+  {
+    icon: <Headphones className="h-5 w-5" />,
+    title: "7. Helpful Customer Support",
+    desc: "Get assistance with subscription enquiries, device configuration, account activation, and common IPTV streaming issues.",
+  },
+  {
+    icon: <BadgePoundSterling className="h-5 w-5" />,
+    title: "8. Affordable UK IPTV Subscription Prices",
+    desc: "Choose budget-friendly packages, with our 12-month IPTV subscription costing just £70, equivalent to £5.83 monthly.",
   },
 ];
 
 export default function WhyBestSection() {
+  const phoneNumber = "447482794475";
+
   return (
     <section className="mx-auto max-w-7xl w-full px-6 py-12 sm:px-8 sm:py-16 lg:py-24 bg-white">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-14 items-start">
@@ -61,36 +76,62 @@ export default function WhyBestSection() {
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
           className="lg:col-span-5 flex flex-col"
         >
+          <span
+            className="text-[11px] sm:text-xs font-bold tracking-widest uppercase mb-3"
+            style={{ color: RED }}
+          >
+            #1 Trusted IPTV British Provider in the UK at Discounted Rates with Reselling
+          </span>
           <h2 className="text-[26px] sm:text-4xl lg:text-[40px] font-extrabold tracking-tight leading-[1.12]">
-            <span style={{ color: NAVY }}>Why We Are Considered One of the </span>
-            <span style={{ color: RED }}>Best IPTV UK Services</span>
+            <span style={{ color: NAVY }}>Get British IPTV 4K from the </span>
+            <span style={{ color: RED }}>Best IPTV Provider in the UK</span>
+            <span style={{ color: NAVY }}> to Enjoy UK IPTV Streaming</span>
           </h2>
 
           <div className="mt-4 sm:mt-6 space-y-3 text-[#343341] text-[13px] sm:text-[15px] leading-relaxed">
             <p>
-              Finding the best IPTV UK service is not just about accessing
-              channels. Modern viewers want a reliable IPTV provider that
-              delivers quality streaming, device compatibility, flexible viewing
-              options, and a smooth user experience.
+              Experience high-quality UK IPTV streaming with Brit IPTV. Enjoy a
+              broad live IPTV UK channel list, sports, movies and TV series in
+              HD, Full HD and 4K quality where available.
             </p>
             <p>
-              Our IPTV UK platform is designed to meet those expectations.
-              Whether you are searching for IPTV Subscription UK plans, British
-              IPTV access, or a complete United Kingdom IPTV solution, our goal
-              is to provide a convenient and enjoyable entertainment experience.
+              Watch your favourite entertainment on Amazon Firestick, Android TV,
+              Samsung and LG Smart TVs, Apple TV, smartphones and tablets. Our
+              IPTV service makes it easy to stream on compatible devices without
+              a satellite dish.
+            </p>
+            <p>
+              Brit IPTV offers flexible subscription options, convenient setup,
+              and customer support to make your everyday streaming experience
+              simple and enjoyable.
             </p>
           </div>
 
-          <motion.a
-            whileHover={{ scale: 1.02 }}
-            whileTap={{ scale: 0.98 }}
-            href="/contact/"
-            className="mt-6 sm:mt-8 inline-flex h-12 w-fit items-center gap-2 rounded-[6px] px-6 text-[13px] sm:text-sm font-bold text-white shadow-lg shadow-red-500/20 transition-colors"
-            style={{ backgroundColor: RED }}
-          >
-            <span>Start Free Trial</span>
-            <ArrowRight className="h-4 w-4" />
-          </motion.a>
+          <div className="mt-6 sm:mt-8 flex flex-wrap items-center gap-3">
+            <motion.a
+              whileHover={{ scale: 1.02 }}
+              whileTap={{ scale: 0.98 }}
+              href={`https://wa.me/${phoneNumber}?text=${encodeURIComponent("Hi, I want to know more about Brit IPTV UK")}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex h-12 w-fit items-center gap-2 rounded-[6px] px-6 text-[13px] sm:text-sm font-bold text-white shadow-lg shadow-red-500/20 transition-colors"
+              style={{ backgroundColor: RED }}
+            >
+              <MessageCircle className="h-4 w-4" />
+              <span>WhatsApp Us</span>
+            </motion.a>
+
+            <motion.a
+              whileHover={{ scale: 1.02 }}
+              whileTap={{ scale: 0.98 }}
+              href="/subscription-plans/"
+              className="inline-flex h-12 w-fit items-center gap-2 rounded-[6px] border border-zinc-200 bg-white px-6 text-[13px] sm:text-sm font-bold transition-colors hover:bg-zinc-50"
+              style={{ color: NAVY }}
+            >
+              <span>Get Instant Access</span>
+              <ArrowRight className="h-4 w-4" />
+            </motion.a>
+          </div>
         </motion.div>
 
         {/* Right: dashboard image */}
@@ -104,7 +145,7 @@ export default function WhyBestSection() {
           <div className="relative w-full max-w-[360px] sm:max-w-[560px] lg:max-w-none mx-auto aspect-[1024/819]">
             <Image
               src="/Why We Are Considered One of the Best IPTV UK Services.PNG"
-              alt="Why We Are Considered One of the Best IPTV UK Services"
+              alt="Get British IPTV 4K from the Best IPTV Provider in the UK"
               fill
               className="object-contain"
               sizes="(max-width: 640px) 360px, (max-width: 1024px) 560px, 720px"
@@ -114,8 +155,25 @@ export default function WhyBestSection() {
 
       </div>
 
-      {/* Feature cards — full-width row below */}
-      <div className="mt-10 sm:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-4 sm:gap-5">
+      {/* Why Choose Brit IPTV subheading + 8 feature cards */}
+      <div className="mt-12 sm:mt-16">
+        <div className="max-w-3xl mb-6 sm:mb-8">
+          <h3
+            className="text-[22px] sm:text-3xl font-extrabold tracking-tight leading-tight"
+            style={{ color: NAVY }}
+          >
+            Why Choose Brit IPTV for Your{" "}
+            <span style={{ color: RED }}>British IPTV Subscription?</span>
+          </h3>
+          <p className="mt-2.5 text-[#343341] text-[13px] sm:text-[15px] leading-relaxed">
+            Choose Brit IPTV for convenient streaming, flexible subscription
+            options, and entertainment across compatible devices. Our UK IPTV
+            service focuses on picture quality, easy setup, and helpful customer
+            support.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
         {features.map((feature, i) => (
           <motion.div
             key={i}
@@ -143,6 +201,7 @@ export default function WhyBestSection() {
             </p>
           </motion.div>
         ))}
+        </div>
       </div>
     </section>
   );
