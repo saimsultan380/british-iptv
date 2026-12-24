@@ -70,9 +70,8 @@ export default function ResellerPanelClient() {
                 className="text-[26px] sm:text-4xl lg:text-[46px] font-extrabold tracking-tight leading-[1.12] mb-4 sm:mb-5"
                 style={{ color: NAVY }}
               >
-                IPTV Reseller UK &ndash; Start Your{" "}
-                <span style={{ color: RED }}>Business</span> with a Professional
-                Reseller Panel
+                IPTV Reseller UK &ndash; Start Your UK IPTV Business with a{" "}
+                <span style={{ color: RED }}>Professional IPTV Reseller Panel</span>
               </SkewedTextReveal>
 
               <motion.div
@@ -86,57 +85,63 @@ export default function ResellerPanelClient() {
                 className="space-y-1.5 sm:space-y-4 text-[#343341] text-[10px] sm:text-[14px] leading-[1.45] sm:leading-relaxed mb-3.5 sm:mb-8"
               >
                 <p>
-                  Looking for a reliable IPTV Reseller UK program that helps you
-                  build a profitable streaming business? Our IPTV Reseller Panel
-                  is designed for entrepreneurs, agencies, freelancers, and
-                  businesses that want to sell premium IPTV subscriptions while
-                  maintaining complete control over their customers, pricing,
-                  and growth.
+                  Start your own IPTV reseller business with Brit IPTV. Our
+                  reseller programme provides access to a dedicated IPTV
+                  reseller panel where you can manage customer subscriptions,
+                  organise accounts, monitor credits, and handle renewals from
+                  one dashboard.
                 </p>
                 <p>
-                  Whether you are completely new to the IPTV industry or already
-                  manage an existing customer base, our IPTV UK Reseller
-                  platform provides everything you need to start and scale your
-                  business. From instant reseller panel activation and a
-                  flexible credit system to customer management tools and
-                  responsive reseller support, you receive the resources
-                  required to operate your IPTV business with confidence.
+                  Whether you are a beginner exploring the reseller market or an
+                  established seller looking to manage more customers, our IPTV
+                  reseller solutions offer a structured way to organise your
+                  business.
                 </p>
                 <p>
-                  Unlike many reseller programs that focus only on selling
-                  credits, our platform is built around long-term business
-                  growth. You can create customer subscriptions, manage
-                  accounts, monitor activity, generate M3U playlists where
-                  supported, and control your reseller operations through a
-                  simple and user-friendly dashboard.
-                </p>
-                <p>
-                  If you are searching for the best IPTV Reseller UK solution
-                  with a powerful Reseller IPTV Panel, flexible credit
-                  management, and dependable infrastructure, you are in the
-                  right place.
+                  Interested in becoming a reseller? Contact our team to discuss
+                  panel access, available credit packages, and reseller
+                  requirements.
                 </p>
               </motion.div>
 
-              <motion.a
-                initial={{ opacity: 0, y: 24 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{
-                  duration: 0.7,
-                  ease: [0.22, 1, 0.36, 1],
-                  delay: 0.22,
-                }}
-                whileHover={{ scale: 1.02 }}
-                whileTap={{ scale: 0.98 }}
-                href={whatsappHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex w-fit max-w-full self-start items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-[10px] sm:gap-2.5 sm:px-7 sm:py-3.5 sm:text-[14px] font-bold text-white shadow-lg shadow-red-500/25 transition-colors"
-                style={{ backgroundColor: RED }}
-              >
-                <Rocket className="h-3.5 w-3.5 sm:h-4 sm:w-4 shrink-0" />
-                Start Your IPTV Reseller Business Today
-              </motion.a>
+              <div className="flex flex-wrap items-center gap-3">
+                <motion.a
+                  initial={{ opacity: 0, y: 24 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{
+                    duration: 0.7,
+                    ease: [0.22, 1, 0.36, 1],
+                    delay: 0.22,
+                  }}
+                  whileHover={{ scale: 1.02 }}
+                  whileTap={{ scale: 0.98 }}
+                  href={whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex w-fit max-w-full self-start items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-[10px] sm:gap-2.5 sm:px-7 sm:py-3.5 sm:text-[14px] font-bold text-white shadow-lg shadow-red-500/25 transition-colors"
+                  style={{ backgroundColor: RED }}
+                >
+                  <Rocket className="h-3.5 w-3.5 sm:h-4 sm:w-4 shrink-0" />
+                  Get IPTV Reseller Access
+                </motion.a>
+
+                <motion.a
+                  initial={{ opacity: 0, y: 24 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{
+                    duration: 0.7,
+                    ease: [0.22, 1, 0.36, 1],
+                    delay: 0.26,
+                  }}
+                  whileHover={{ scale: 1.02 }}
+                  whileTap={{ scale: 0.98 }}
+                  href="/contact/"
+                  className="inline-flex w-fit max-w-full self-start items-center justify-center gap-2 rounded-xl border border-zinc-200 bg-white px-4 py-2.5 text-[10px] sm:px-6 sm:py-3.5 sm:text-[14px] font-bold transition-colors hover:bg-zinc-50"
+                  style={{ color: NAVY }}
+                >
+                  Contact Our Team
+                </motion.a>
+              </div>
             </div>
 
             {/* Right Visual */}

@@ -10,50 +10,50 @@ const plans = [
   {
     icon: Rocket,
     title: "Starter Reseller Package",
-    description:
-      "Ideal for beginners who want to learn how the IPTV reseller business works while building their first customer base.",
-    listLabel: "Perfect for:",
+    description: "A practical starting point for new resellers.",
+    listLabel: "Suitable for:",
     items: [
       "First-time IPTV resellers",
+      "Individual entrepreneurs",
       "Freelancers",
       "Small online businesses",
-      "Side-income projects",
+      "Part-time reseller projects",
     ],
     recommended: false,
-    cta: "Get Starter Package",
-    whatsappMessage: "Hi, I want the Starter Reseller Package",
+    cta: "Enquire About Starter Access",
+    whatsappMessage: "Hi, I want to enquire about the Starter Reseller Package",
   },
   {
     icon: Award,
     title: "Professional Reseller Package",
-    description:
-      "Designed for resellers with an established customer base who require additional credits and greater flexibility to manage business growth.",
+    description: "More flexibility for an expanding customer base.",
     listLabel: "Suitable for:",
     items: [
-      "Growing IPTV businesses",
-      "Digital agencies",
-      "Online entrepreneurs",
+      "Growing reseller businesses",
       "Existing IPTV sellers",
+      "Digital entrepreneurs",
+      "Online service providers",
+      "Small agencies",
     ],
     recommended: true,
-    cta: "Get Professional Package",
-    whatsappMessage: "Hi, I want the Professional Reseller Package",
+    cta: "Enquire About Professional Access",
+    whatsappMessage: "Hi, I want to enquire about the Professional Reseller Package",
   },
   {
     icon: Building2,
     title: "Enterprise Reseller Package",
-    description:
-      "Built for businesses managing large customer volumes and planning long-term expansion through advanced reseller management.",
-    listLabel: "Recommended for:",
+    description: "An option for larger reseller operations.",
+    listLabel: "Suitable for:",
     items: [
+      "Established IPTV businesses",
       "High-volume resellers",
-      "IPTV distributors",
-      "Agencies",
-      "Large streaming businesses",
+      "Digital agencies",
+      "Subscription distributors",
+      "Businesses planning expansion",
     ],
     recommended: false,
-    cta: "Get Enterprise Package",
-    whatsappMessage: "Hi, I want the Enterprise Reseller Package",
+    cta: "Enquire About Enterprise Access",
+    whatsappMessage: "Hi, I want to enquire about the Enterprise Reseller Package",
   },
 ];
 
@@ -91,27 +91,20 @@ export default function ResellerPricingSection() {
           className="text-[26px] sm:text-[32px] lg:text-[38px] font-extrabold tracking-tight leading-[1.15] mb-5"
           style={{ color: NAVY }}
         >
-          IPTV Reseller UK Plans Designed for Every Business Stage
+          Find the Right IPTV Reseller Package for Your Business
         </h2>
 
         <div className="space-y-4 text-[#343341] text-[13px] sm:text-[14px] leading-relaxed">
           <p>
-            Every reseller has different business goals. Some are just starting
-            their first IPTV business, while others already manage a growing
-            customer base and need additional credits to support expansion.
+            Every reseller has different requirements. Some want to start with a
+            small customer base, while others need more credits to manage an
+            established business.
           </p>
           <p>
-            Our IPTV Reseller UK plans are designed to provide flexibility for
-            businesses of every size. Whether you are creating your first
-            customer account or managing hundreds of active subscriptions, you
-            can choose a reseller package that matches your current requirements
-            and upgrade whenever your business grows.
-          </p>
-          <p>
-            Each reseller package includes access to a professional IPTV
-            Reseller Panel, allowing you to create subscriptions, manage
-            customer accounts, monitor activity, and organize your business from
-            one dashboard.
+            Explore the available IPTV reseller packages and choose an option
+            according to your expected customer volume and business requirements.
+            Contact our team for current package prices, credit quantities, and
+            availability before choosing your reseller option.
           </p>
         </div>
       </motion.div>

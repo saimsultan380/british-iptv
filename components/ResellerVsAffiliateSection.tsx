@@ -26,34 +26,40 @@ const comparisonRows: {
   affiliate: string;
 }[] = [
   {
-    feature: "Pricing Control",
+    feature: "Access Type",
     icon: Tag,
-    reseller: "Control your own pricing",
-    affiliate: "Fixed commission",
+    reseller: "Business-oriented management access",
+    affiliate: "Personal viewing access",
   },
   {
-    feature: "Customer Management",
+    feature: "Account Scope",
     icon: Users,
-    reseller: "Manage customer subscriptions",
-    affiliate: "No customer management",
+    reseller: "Customer account management",
+    affiliate: "Individual account",
   },
   {
-    feature: "Customer Base",
+    feature: "Subscriptions",
     icon: UserPlus,
-    reseller: "Build your own customer base",
-    affiliate: "Refer customers only",
+    reseller: "Manage eligible customer subscriptions",
+    affiliate: "Personal subscription period",
   },
   {
-    feature: "Business Growth",
+    feature: "Credits",
     icon: TrendingUp,
-    reseller: "Flexible business growth",
-    affiliate: "Limited earning model",
+    reseller: "Reseller credit management",
+    affiliate: "No reseller credit balance",
   },
   {
-    feature: "Business Opportunity",
+    feature: "Renewals",
     icon: Briefcase,
-    reseller: "Long-term business opportunity",
-    affiliate: "Campaign-based income",
+    reseller: "Organised customer renewals",
+    affiliate: "Individual renewal",
+  },
+  {
+    feature: "Intended For",
+    icon: Briefcase,
+    reseller: "Intended for authorised resellers",
+    affiliate: "Intended for viewers",
   },
 ];
 
@@ -83,29 +89,18 @@ export default function ResellerVsAffiliateSection() {
               className="text-[24px] sm:text-[34px] lg:text-[38px] font-extrabold tracking-tight leading-[1.15] mb-5 sm:mb-6"
             >
               <span style={{ color: NAVY }}>
-                IPTV Reseller vs Affiliate Program &ndash;{" "}
+                IPTV Reseller Panel vs{" "}
               </span>
               <span style={{ color: RED }}>
-                Which Business Model Is Right for You?
+                Regular IPTV Subscription
               </span>
             </h2>
 
             <div className="space-y-3 sm:space-y-4 text-[#343341] text-[13px] sm:text-[14px] leading-relaxed mb-6">
               <p>
-                People often confuse an IPTV reseller program with an affiliate
-                program, but they are two very different business models.
-              </p>
-              <p>
-                With an affiliate program, you simply refer customers and earn a
-                commission after a successful sale. You have no control over
-                pricing, subscriptions, customer management, or business growth.
-              </p>
-              <p>
-                An IPTV Reseller UK program gives you complete control over your
-                business. You purchase reseller credits, create customer
-                subscriptions, manage accounts through your reseller panel, and
-                set your own selling prices. This flexibility allows you to build
-                long-term customer relationships while growing your own brand.
+                An ordinary IPTV subscription is intended for personal viewing,
+                whereas a reseller panel provides tools for managing customer
+                subscriptions.
               </p>
             </div>
           </motion.div>
@@ -182,7 +177,7 @@ export default function ResellerVsAffiliateSection() {
                     className="text-[12px] sm:text-[13px] font-extrabold"
                     style={{ color: RED }}
                   >
-                    IPTV Reseller
+                    IPTV Reseller Panel
                   </span>
                 </div>
               </div>
@@ -190,7 +185,7 @@ export default function ResellerVsAffiliateSection() {
                 <div className="flex flex-col items-center gap-1.5">
                   <User className="h-4 w-4 text-zinc-400" />
                   <span className="text-[12px] sm:text-[13px] font-bold text-[#343341]">
-                    Affiliate Program
+                    Regular IPTV Subscription
                   </span>
                 </div>
               </div>

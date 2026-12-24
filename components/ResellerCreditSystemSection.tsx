@@ -7,11 +7,11 @@ const NAVY = "#0B1E5C";
 const RED = "#D72C2C";
 
 const benefits = [
-  "Easy subscription creation",
-  "Simple inventory management",
-  "Flexible business planning",
-  "Efficient customer administration",
-  "Organized reseller workflow",
+  "Easier subscription planning",
+  "Better control over available credits",
+  "Organised customer activations",
+  "Convenient renewal management",
+  "Clearer reseller account administration",
 ];
 
 export default function ResellerCreditSystemSection() {
@@ -40,7 +40,7 @@ export default function ResellerCreditSystemSection() {
               className="text-[26px] sm:text-[34px] lg:text-[38px] font-extrabold tracking-tight leading-[1.15] mb-5 sm:mb-6"
               style={{ color: NAVY }}
             >
-              Understanding the IPTV Credit System
+              Understand the IPTV Reseller Credit System
             </h2>
           </motion.div>
 
@@ -52,33 +52,33 @@ export default function ResellerCreditSystemSection() {
             className="space-y-3 sm:space-y-4 text-[#343341] text-[13px] sm:text-[14px] leading-relaxed mb-5 sm:mb-6"
           >
             <p>
-              One of the most important parts of any IPTV Reseller UK program is
-              understanding how reseller credits work.
+              Reseller credits help you manage subscription activations and
+              renewals without handling every customer account separately. The
+              available credit balance determines how many subscriptions you can
+              create, depending on the applicable credit requirements.
             </p>
             <p>
-              The credit system is designed to simplify subscription management.
-              Each subscription you create uses the required number of credits
-              based on the selected subscription duration. This approach allows
-              you to monitor available credits while planning future sales and
-              customer renewals.
+              <strong>How the Credit System Works:</strong>
             </p>
-            <p>
-              Instead of managing complicated billing systems, reseller credits
-              provide a straightforward way to organize your business operations.
-            </p>
+            <ul className="space-y-2 list-disc pl-5">
+              <li>
+                <strong>Add Credits:</strong> Purchase an available reseller
+                credit package.
+              </li>
+              <li>
+                <strong>Create Subscriptions:</strong> Use credits to activate
+                eligible customer accounts.
+              </li>
+              <li>
+                <strong>Manage Renewals:</strong> Allocate credits towards
+                eligible subscription renewals.
+              </li>
+              <li>
+                <strong>Check Your Balance:</strong> Monitor remaining credits
+                through your reseller account.
+              </li>
+            </ul>
           </motion.div>
-
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.55, ease: "easeOut", delay: 0.1 }}
-            className="text-[#343341] text-[13px] sm:text-[14px] leading-relaxed mb-6 sm:mb-8"
-          >
-            Whether you are creating your first customer account or managing a
-            growing IPTV business, the credit system provides a structured
-            approach that keeps your reseller operations simple and efficient.
-          </motion.p>
 
           <motion.a
             initial={{ opacity: 0, y: 16 }}
@@ -109,7 +109,7 @@ export default function ResellerCreditSystemSection() {
               className="text-[17px] sm:text-[19px] font-extrabold mb-5 sm:mb-6"
               style={{ color: NAVY }}
             >
-              Benefits of the Credit System
+              Benefits of Credit-Based Management
             </h3>
             <ul>
               {benefits.map((benefit, index) => (

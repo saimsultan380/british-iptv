@@ -14,11 +14,12 @@ const NAVY = "#0B1E5C";
 const RED = "#D72C2C";
 
 const benefits = [
-  "Professional business identity",
-  "Stronger customer trust",
-  "Improved brand recognition",
-  "Scalable reseller operations",
-  "Long-term business development",
+  "New Entrepreneurs — Start a small online subscription business.",
+  "Existing IPTV Sellers — Organise customer accounts and renewals.",
+  "Freelancers — Add subscription services to an existing business.",
+  "Digital Agencies — Manage eligible customer subscriptions.",
+  "Online Businesses — Expand their range of authorised digital services.",
+  "Established Resellers — Manage a larger customer base.",
 ];
 
 const features = [
@@ -101,7 +102,7 @@ export default function ResellerWhiteLabelSection() {
             className="text-[26px] sm:text-[32px] lg:text-[36px] font-extrabold tracking-tight leading-[1.15]"
             style={{ color: NAVY }}
           >
-            White Label IPTV Reseller Opportunities
+            Who Can Benefit from an IPTV Reseller Programme?
           </h2>
 
           <div
@@ -111,15 +112,13 @@ export default function ResellerWhiteLabelSection() {
 
           <div className="space-y-4 text-[#343341] text-[13px] sm:text-[14px] leading-relaxed">
             <p>
-              As your reseller business grows, creating a professional brand
-              becomes increasingly important. A White Label IPTV Reseller solution
-              allows you to build stronger recognition while delivering services
-              under your own business identity.
+              Our reseller options may suit different types of individuals and
+              businesses interested in offering authorised IPTV services.
             </p>
             <p>
-              Instead of focusing only on selling subscriptions, white label
-              opportunities help you establish a professional presence that
-              customers can recognize and trust.
+              Whether you are starting a small online subscription business,
+              adding services as a freelancer, or managing a larger customer base
+              as an established reseller, the panel adapts to your needs.
             </p>
           </div>
         </motion.div>

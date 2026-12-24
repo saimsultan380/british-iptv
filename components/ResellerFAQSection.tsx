@@ -9,55 +9,54 @@ const RED = "#D72C2C";
 
 const faqs = [
   {
-    question: "What is an IPTV Reseller UK?",
+    question: "1. What is an IPTV reseller?",
     answer:
-      "An IPTV Reseller UK program allows individuals or businesses to purchase reseller credits, create customer subscriptions, manage accounts, and sell IPTV services through a professional reseller panel.",
+      "An IPTV reseller is an individual or business that offers authorised IPTV subscriptions to customers. Resellers use an available reseller platform to manage customer accounts, activations, and renewals.",
   },
   {
-    question: "How does an IPTV reseller panel work?",
+    question: "2. What is an IPTV reseller panel?",
     answer:
-      "A reseller panel provides access to business management tools that allow you to create subscriptions, manage customer accounts, monitor activity, and organize your reseller operations from one dashboard.",
+      "An IPTV reseller panel is a management dashboard that allows authorised resellers to create customer subscriptions, monitor credits, manage accounts, and organise renewals from one place.",
   },
   {
-    question: "How do IPTV reseller credits work?",
+    question: "3. How can I become an IPTV reseller in the UK?",
     answer:
-      "Credits are used to create customer subscriptions based on the selected subscription duration. Your available credit balance decreases as subscriptions are created.",
+      "Contact Brit IPTV to enquire about reseller access. Discuss the available packages, choose an option that meets your requirements, and follow the account activation instructions.",
   },
   {
-    question: "Can beginners become IPTV resellers?",
+    question: "4. Do I need technical knowledge to use a reseller IPTV panel?",
     answer:
-      "Yes. Many IPTV reseller programs are designed for beginners and provide easy-to-use dashboards, flexible credit systems, and reseller support to help new users get started.",
+      "Basic computer and internet skills are generally sufficient for common account management tasks. You should also familiarise yourself with the panel features and available instructions.",
   },
   {
-    question: "Do IPTV reseller credits expire?",
+    question: "5. How do IPTV reseller credits work?",
     answer:
-      "Credit policies vary between providers. Our reseller plans are designed to offer flexible credit management so you can operate your business with confidence.",
+      "Credits are used to create eligible customer subscriptions and process renewals. The required number of credits depends on the subscription duration and applicable reseller terms.",
   },
   {
-    question: "What makes a good IPTV reseller panel?",
+    question: "6. Can beginners start an IPTV reseller business?",
     answer:
-      "A professional reseller panel should provide customer management, subscription creation, credit management, business monitoring, simple navigation, and reliable reseller support.",
+      "Yes. Beginners can explore available starter options, understand the credit system, and develop their customer base gradually.",
   },
   {
-    question: "Can I build my own IPTV business?",
+    question: "7. Can I manage multiple customers through an IPTV reseller panel?",
     answer:
-      "Yes. An IPTV reseller program allows you to create your own customer base, manage subscriptions, set your own prices, and grow your business over time.",
+      "A reseller panel is designed to help manage multiple customer accounts from one dashboard. The number of accounts you can manage depends on your available credits and account terms.",
   },
   {
-    question:
-      "What is the difference between a reseller panel and a White Label IPTV solution?",
+    question: "8. What is the difference between an IPTV reseller and an IPTV affiliate?",
     answer:
-      "A reseller panel allows you to manage customer subscriptions, while a White Label IPTV solution focuses on building your own business identity and brand experience.",
+      "An IPTV reseller manages customer subscriptions through an authorised reseller platform. An affiliate generally refers customers to a provider and receives a commission under the affiliate programme.",
   },
   {
-    question: "Can I grow my reseller business over time?",
+    question: "9. How much does an IPTV reseller package cost?",
     answer:
-      "Yes. Many resellers begin with a smaller customer base and gradually expand by increasing reseller credits, improving customer service, and developing long-term business relationships.",
+      "Pricing depends on the available reseller package, credit quantity, and applicable terms. Contact Brit IPTV for current prices and package information.",
   },
   {
-    question: "Why choose your IPTV Reseller UK program?",
+    question: "10. How can I get IPTV reseller panel access?",
     answer:
-      "Our reseller platform combines a user-friendly dashboard, flexible credit management, customer administration tools, scalable reseller plans, and dedicated support to help businesses grow with confidence.",
+      "Contact our team through the available enquiry channel to discuss reseller requirements, package options, and account activation.",
   },
 ];
 

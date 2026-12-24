@@ -18,12 +18,12 @@ const RED = "#D72C2C";
 const SECTION_IMAGE = "/Why Start an IPTV Reseller Business.PNG";
 
 const advantages: { icon: LucideIcon; label: string }[] = [
-  { icon: Rocket, label: "Low startup requirements" },
-  { icon: SlidersHorizontal, label: "Flexible business model" },
-  { icon: LayoutDashboard, label: "Manage customers from one dashboard" },
-  { icon: Tag, label: "Sell subscriptions at your own prices" },
-  { icon: TrendingUp, label: "Scale as your business grows" },
-  { icon: GraduationCap, label: "No advanced technical knowledge required" },
+  { icon: Rocket, label: "Customer subscription accounts" },
+  { icon: SlidersHorizontal, label: "Available reseller credits" },
+  { icon: LayoutDashboard, label: "New subscription activations" },
+  { icon: Tag, label: "Subscription renewals and expiry" },
+  { icon: TrendingUp, label: "Customer account information" },
+  { icon: GraduationCap, label: "Day-to-day reseller operations" },
 ];
 
 export default function ResellerWhyStartSection() {
@@ -53,7 +53,7 @@ export default function ResellerWhyStartSection() {
             className="text-[26px] sm:text-[34px] lg:text-[38px] font-extrabold tracking-tight leading-[1.15]"
             style={{ color: NAVY }}
           >
-            Why Start an IPTV Reseller Business?
+            Start Selling IPTV with a Reseller Programme Built for the UK Market
           </motion.h2>
 
           <motion.div
@@ -64,18 +64,14 @@ export default function ResellerWhyStartSection() {
             className="mt-4 sm:mt-5 space-y-3 sm:space-y-4 text-[#343341] text-[13px] sm:text-[14px] leading-relaxed"
           >
             <p>
-              The demand for internet-based television services continues to grow
-              as more viewers choose flexible streaming over traditional
-              television. This creates an opportunity for entrepreneurs who want
-              to build an online business without developing a streaming platform
-              from scratch.
+              An IPTV reseller business gives you an opportunity to offer
+              subscription services to customers while managing your sales and
+              customer accounts through a dedicated platform.
             </p>
             <p>
-              An IPTV Reseller UK business allows you to purchase reseller
-              credits, create customer subscriptions, and sell IPTV services under
-              your own pricing strategy. Instead of managing complex streaming
-              infrastructure, you focus on building customer relationships and
-              growing your business while using a professional reseller dashboard.
+              With Brit IPTV, you can explore reseller options designed for
+              individuals, online entrepreneurs, and businesses interested in
+              the UK streaming market.
             </p>
           </motion.div>
         </div>
@@ -114,11 +110,11 @@ export default function ResellerWhyStartSection() {
             className="text-[16px] sm:text-[18px] font-extrabold mb-2"
             style={{ color: NAVY }}
           >
-            Why Entrepreneurs Choose IPTV Reselling
+            What You Can Manage
           </h3>
           <p className="text-[#343341] text-[12.5px] sm:text-[13.5px] leading-relaxed">
-            Starting an IPTV reseller business offers several practical
-            advantages:
+            Everything you need to run your reseller operations from one
+            platform:
           </p>
         </motion.div>
 

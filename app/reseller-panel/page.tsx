@@ -3,9 +3,9 @@ import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import ResellerPanelClient from "./ResellerPanelClient";
 
 export const metadata = pageMetadata({
-  title: "IPTV Reseller UK – Panel, Credits & Wholesale Packages",
+  title: "IPTV Reseller UK: Buy IPTV Reseller Panel UK & Start Earning",
   description:
-    "Join our IPTV Reseller UK programme and manage customers, subscriptions and credits through one panel with flexible wholesale packages and support.",
+    "Start your IPTV reseller business in the UK with a dedicated IPTV reseller panel. Manage customer accounts, credits & renewals. Get a Reseller IPTV Panel UK",
   path: "/reseller-panel/",
 });
 

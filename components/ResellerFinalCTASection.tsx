@@ -33,15 +33,22 @@ export default function ResellerFinalCTASection() {
             className="text-[22px] sm:text-4xl lg:text-[44px] font-extrabold tracking-tight leading-tight mb-4 sm:mb-5 max-w-3xl"
             style={{ color: NAVY }}
           >
-            Build a Stronger IPTV Business with the Right{" "}
-            <span style={{ color: RED }}>Reseller Partner</span>
+            Ready to Start Your{" "}
+            <span style={{ color: RED }}>IPTV Reseller Business?</span>
           </h2>
 
-          <p className="text-[#343341] text-[13px] sm:text-[16px] leading-relaxed max-w-2xl mb-6 sm:mb-8">
-            Choosing the right IPTV Reseller UK program is about more than
-            purchasing reseller credits. It is about finding a reliable business
-            partner that provides the tools, flexibility, and support needed for
-            long-term success.
+          <p className="text-[#343341] text-[13px] sm:text-[16px] leading-relaxed max-w-2xl mb-4">
+            Take the next step towards organising your reseller business with
+            Brit IPTV. Explore available reseller packages, enquire about IPTV
+            reseller panel access, and find an option that matches your business
+            requirements.
+          </p>
+
+          <p className="text-[#343341] text-[13px] sm:text-[15px] leading-relaxed max-w-2xl mb-6 sm:mb-8">
+            Whether you are starting as a new reseller or managing an existing
+            customer base, our team can help you understand the available
+            options. Contact Brit IPTV today to enquire about reseller access
+            and get started.
           </p>
 
           <div className="flex flex-row flex-wrap items-center justify-center gap-3">
@@ -54,21 +61,19 @@ export default function ResellerFinalCTASection() {
               className="group inline-flex h-12 items-center justify-center gap-2 rounded-xl px-6 sm:px-8 text-[13px] sm:text-sm font-bold text-white shadow-[0_10px_28px_rgba(215,44,44,0.28)] transition-shadow hover:shadow-[0_14px_36px_rgba(215,44,44,0.38)] whitespace-nowrap"
               style={{ backgroundColor: RED }}
             >
-              Start Your IPTV Reseller Journey Today
+              Get Your IPTV Reseller Panel
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1 shrink-0" />
             </motion.a>
 
             <motion.a
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.97 }}
-              href={whatsappHref}
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/contact/"
               className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-zinc-200 bg-white px-6 sm:px-8 text-[13px] sm:text-sm font-bold transition-colors hover:bg-zinc-50 whitespace-nowrap"
               style={{ color: NAVY }}
             >
               <MessageCircle className="h-4 w-4 text-green-500 shrink-0" />
-              Contact Us on WhatsApp
+              Speak to Our Team
             </motion.a>
           </div>
         </div>

@@ -17,28 +17,28 @@ const PHONE_NUMBER = "447482794475";
 const steps = [
   {
     icon: ShoppingCart,
-    title: "Step 1 – Choose Your Reseller Package",
+    title: "01. Contact Our Team",
     description:
-      "Select the reseller plan that matches your business goals. Whether you are starting with a smaller credit package or planning for larger customer volumes, flexible reseller options help you scale at your own pace.",
+      "Discuss your business requirements and ask about available reseller packages.",
   },
   {
     icon: Monitor,
     accent: "lock" as const,
-    title: "Step 2 – Receive Your IPTV Reseller Panel",
+    title: "02. Choose Your Package",
     description:
-      "Once your reseller package is activated, you receive secure access to your IPTV reseller dashboard. From there, you can begin managing customers, creating subscriptions, and monitoring your reseller activity.",
+      "Select a reseller option according to your expected customer volume and credit requirements.",
   },
   {
     icon: UserPlus,
-    title: "Step 3 – Create Customer Subscriptions",
+    title: "03. Receive Panel Access",
     description:
-      "Use your available credits to generate customer accounts based on the subscription period you choose. The panel helps simplify subscription management while keeping everything organized in one place.",
+      "Once your reseller account is approved and activated, receive your panel login details.",
   },
   {
     icon: BarChart3,
-    title: "Step 4 – Grow Your IPTV Business",
+    title: "04. Manage Subscriptions & 05. Organise Renewals",
     description:
-      "As your customer base expands, your reseller panel continues to provide the tools needed to manage subscriptions, monitor accounts, and support long-term business growth.",
+      "Use your available panel tools and credits to create eligible customer subscriptions, monitor accounts, check expiry dates, and manage eligible renewals.",
   },
 ];
 
@@ -87,13 +87,13 @@ export default function ResellerHowItWorksSection() {
               className="text-[26px] sm:text-[34px] lg:text-[38px] font-extrabold tracking-tight leading-[1.15] mb-4 sm:mb-5"
               style={{ color: NAVY }}
             >
-              How Our IPTV Reseller Panel Works
+              How to Become an IPTV Reseller with Brit IPTV
             </h2>
             <p className="text-[#343341] text-[13px] sm:text-[14px] leading-relaxed mb-6 sm:mb-8">
-              Starting an IPTV reseller business is straightforward when you have
-              the right platform and support. Our reseller program follows a
-              simple process that allows you to begin selling subscriptions
-              without unnecessary complexity.
+              Getting started with our IPTV reseller programme follows a
+              straightforward process—from contacting our team and choosing your
+              package to receiving panel access and managing customer
+              subscriptions and renewals.
             </p>
           </motion.div>
 

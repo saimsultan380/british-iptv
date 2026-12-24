@@ -8,33 +8,33 @@ const RED = "#D72C2C";
 const features = [
   {
     num: "01",
-    title: "Easy Customer Management",
+    title: "Customer Account Control",
     description:
-      "Create, activate, suspend, renew, or remove customer subscriptions from a single dashboard. The interface is designed to make account management simple, even for first-time resellers.",
+      "Create and manage customer subscriptions through your reseller dashboard.",
   },
   {
     num: "02",
-    title: "Flexible IPTV Credit System",
+    title: "Credit Monitoring",
     description:
-      "The reseller panel uses a straightforward credit system that allows you to activate subscriptions based on the selected duration. This approach makes it easier to manage inventory while planning future business growth.",
+      "Keep track of your available credits and subscription usage.",
   },
   {
     num: "03",
-    title: "Professional IPTV Dashboard",
+    title: "Subscription Renewals",
     description:
-      "Monitor customer accounts, manage subscription durations, review account activity, and organize your reseller operations through a clean and user-friendly dashboard.",
+      "Monitor expiry dates and organise customer renewals.",
   },
   {
     num: "04",
-    title: "Built for Business Growth",
+    title: "Account Management",
     description:
-      "Whether you manage a few customers or hundreds of active subscriptions, the reseller panel is designed to grow alongside your business while maintaining a simple management experience.",
+      "Access customer subscription information and manage available account options.",
   },
   {
     num: "05",
-    title: "Dedicated Reseller Support",
+    title: "Simple Dashboard & Reseller Assistance",
     description:
-      "Questions and technical issues can arise at any stage of your reseller journey. Our dedicated support team is available to assist with panel setup, activation, account management, and reseller guidance whenever you need help.",
+      "Use a central management interface to organise your reseller activities, and contact our team for help with panel access, activation, and reseller enquiries.",
   },
 ];
 
@@ -109,7 +109,7 @@ export default function WhyChooseResellerPanelSection() {
           className="text-[26px] sm:text-[34px] lg:text-[38px] font-extrabold tracking-tight leading-[1.15]"
           style={{ color: NAVY }}
         >
-          Why Choose Our IPTV Reseller Panel?
+          Manage Your Customers Through One IPTV Reseller Panel
         </h2>
 
         <div
@@ -119,14 +119,10 @@ export default function WhyChooseResellerPanelSection() {
 
         <div className="space-y-4 text-[#343341] text-[13px] sm:text-[14px] leading-relaxed">
           <p>
-            A reseller panel is more than a place to create subscriptions. It is
-            the foundation of your IPTV business. Choosing the right platform
-            helps you manage customers more efficiently while providing a better
-            overall experience for the people you serve.
-          </p>
-          <p>
-            Our IPTV Reseller Panel has been designed to simplify everyday
-            reseller tasks while giving you greater control over your business.
+            Managing multiple subscriptions becomes easier when your essential
+            reseller tools are available in one place. Our IPTV reseller panel
+            is designed to help you organise customer accounts and handle common
+            subscription tasks.
           </p>
         </div>
       </motion.div>

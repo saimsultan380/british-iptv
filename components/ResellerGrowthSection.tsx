@@ -17,28 +17,28 @@ const RED = "#D72C2C";
 const steps: { icon: LucideIcon; title: string; desc: string }[] = [
   {
     icon: User,
-    title: "Understand Your Customers",
-    desc: "Take time to understand what your customers value most. Many users look for reliable streaming, simple setup, responsive support, and a smooth viewing experience. Meeting these expectations helps create satisfied customers who are more likely to renew their subscriptions.",
-  },
-  {
-    icon: Headphones,
-    title: "Deliver Professional Customer Support",
-    desc: "Good support builds trust. Respond to customer questions quickly, provide clear setup guidance, and assist with activation or account-related issues whenever possible.",
-  },
-  {
-    icon: Users,
-    title: "Build Long-Term Customer Relationships",
-    desc: "Returning customers are an important part of business growth. Focus on providing a positive experience that encourages renewals and recommendations.",
+    title: "Know Your Target Audience",
+    desc: "Identify the customers you want to serve and understand their requirements.",
   },
   {
     icon: Megaphone,
-    title: "Promote Your Business Consistently",
-    desc: "Grow your reseller business through your website, social media, referrals, online communities, and digital marketing strategies. Consistent promotion helps you reach new audiences while strengthening your brand.",
+    title: "Set Clear Prices",
+    desc: "Calculate your costs and set transparent subscription prices.",
+  },
+  {
+    icon: Headphones,
+    title: "Provide Helpful Support",
+    desc: "Assist customers with account enquiries, compatible devices, and setup instructions.",
+  },
+  {
+    icon: Users,
+    title: "Keep Track of Renewals",
+    desc: "Monitor subscription expiry dates and communicate with customers before renewal.",
   },
   {
     icon: TrendingUp,
-    title: "Scale Your Business Gradually",
-    desc: "Many successful IPTV resellers begin with a small customer base and expand over time. As demand grows, additional reseller credits and business tools make it easier to manage larger numbers of subscriptions efficiently.",
+    title: "Grow at a Manageable Pace",
+    desc: "Expand your customer base according to your available resources and ability to provide support.",
   },
 ];
 
@@ -65,15 +65,14 @@ export default function ResellerGrowthSection() {
             className="text-[26px] sm:text-[34px] lg:text-[38px] font-extrabold tracking-tight leading-[1.15]"
             style={{ color: NAVY }}
           >
-            How to Grow Your{" "}
+            Practical Tips for Building Your{" "}
             <span style={{ color: RED }}>IPTV Reseller</span> Business
-            Successfully
           </h2>
 
           <p className="mt-5 text-[#343341] text-[13px] sm:text-[15px] leading-relaxed">
-            Starting an IPTV reseller business is only the first step. Long-term
-            success comes from providing excellent customer service, building
-            trust, and creating lasting relationships with your clients.
+            Starting is only one part of building a reseller business. Customer
+            satisfaction, good organisation, and consistent communication are
+            equally important.
           </p>
 
           {/* Success tip */}

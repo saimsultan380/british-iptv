@@ -26,55 +26,49 @@ const panelFeatures: {
 }[] = [
   {
     icon: Users,
-    title: "Customer Account Management",
+    title: "Centralised Account Management",
     description:
-      "Create, activate, renew, suspend, or remove customer subscriptions from a single management panel. Keeping accounts organized helps you save time while providing faster customer support.",
+      "Organise customer subscriptions through one reseller dashboard.",
   },
   {
     icon: MonitorPlay,
-    title: "IPTV Subscription Management",
+    title: "Flexible Reseller Options",
     description:
-      "Manage subscription durations, monitor active services, and organize customer accounts through a simple reseller dashboard.",
-  },
-  {
-    icon: ListMusic,
-    title: "M3U Playlist Creation",
-    description:
-      "Generate M3U playlists where supported, making it easier for customers to configure compatible IPTV applications and streaming devices.",
+      "Explore available packages according to your business requirements.",
   },
   {
     icon: Coins,
-    title: "Flexible Credit Management",
+    title: "Simple and Easy Credit Tracking",
     description:
-      "Track your available reseller credits, allocate subscriptions efficiently, and monitor your business inventory through one centralized system.",
+      "Keep your available reseller balance organised.",
   },
   {
     icon: Activity,
-    title: "Business Activity Monitoring",
+    title: "Customer-Focused Operations",
     description:
-      "Review account activity and manage reseller operations through an organized dashboard that keeps important information accessible whenever you need it.",
-  },
-  {
-    icon: Compass,
-    title: "Easy Panel Navigation",
-    description:
-      "The reseller interface is designed for both new and experienced users, allowing you to complete common tasks quickly without unnecessary complexity.",
+      "Manage subscription information and respond to customer enquiries more efficiently.",
   },
   {
     icon: Headphones,
-    title: "Reliable Reseller Support",
+    title: "Support When You Need It",
     description:
-      "If you require assistance with panel management, activation, or customer setup, our reseller support team is available to help.",
+      "Get assistance with reseller access, account activation, and panel-related questions.",
+  },
+  {
+    icon: Compass,
+    title: "Room to Expand",
+    description:
+      "Build your customer base gradually and review your reseller requirements as your business develops.",
   },
 ];
 
 const whyChoose = [
-  "User-friendly dashboard",
-  "Simple customer management",
-  "Flexible subscription creation",
-  "Organized reseller workflow",
-  "Scalable business tools",
-  "Dedicated reseller support",
+  "Centralised Account Management",
+  "Flexible Reseller Options",
+  "Simple and Easy Credit Tracking",
+  "Customer-Focused Operations",
+  "Support When You Need It",
+  "Room to Expand",
 ];
 
 export default function ResellerPanelFeaturesSection() {
@@ -97,9 +91,9 @@ export default function ResellerPanelFeaturesSection() {
               className="text-[26px] sm:text-[34px] lg:text-[38px] font-extrabold tracking-tight leading-[1.15] mb-3"
               style={{ color: NAVY }}
             >
-              Powerful IPTV{" "}
-              <span style={{ color: RED }}>Reseller</span> Panel{" "}
-              <span style={{ color: RED }}>Features</span>
+              Why Choose{" "}
+              <span style={{ color: RED }}>Brit IPTV</span> for Your{" "}
+              <span style={{ color: RED }}>Reseller Business?</span>
             </h2>
             <div
               className="mb-5 sm:mb-6 h-[3px] w-10 rounded-full"
@@ -108,13 +102,9 @@ export default function ResellerPanelFeaturesSection() {
 
             <div className="space-y-3 sm:space-y-4 text-[#343341] text-[13px] sm:text-[14px] leading-relaxed mb-6 sm:mb-8">
               <p>
-                A successful IPTV reseller business depends on more than credits.
-                You need reliable management tools that simplify daily operations
-                and help you deliver a better experience to your customers.
-              </p>
-              <p>
-                Our IPTV Reseller Panel combines essential business tools into
-                one easy-to-use dashboard.
+                Choosing a reseller partner involves more than comparing credit
+                packages. You also need accessible management tools, clear
+                communication, and assistance when required.
               </p>
             </div>
           </motion.div>
