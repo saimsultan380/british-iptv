@@ -33,7 +33,6 @@ export default function Header() {
           <a href="/subscription-plans/" className="hover:text-[#D72C2C] transition-colors">Subscription Plans</a>
           <a href="/uk-iptv-channels-list/" className="hover:text-[#D72C2C] transition-colors">Channels List</a>
           <a href="/reseller-panel/" className="hover:text-[#D72C2C] transition-colors">Reseller Panel</a>
-          <a href="/blog/" className="hover:text-[#D72C2C] transition-colors">Blog</a>
           <a href="/contact/" className="hover:text-[#D72C2C] transition-colors">Contact Us</a>
         </nav>
 
@@ -73,7 +72,6 @@ export default function Header() {
               <a href="/subscription-plans/" onClick={() => setMobileMenuOpen(false)} className="hover:text-[#D72C2C] transition-colors">Subscription Plans</a>
               <a href="/uk-iptv-channels-list/" onClick={() => setMobileMenuOpen(false)} className="hover:text-[#D72C2C] transition-colors">Channels List</a>
               <a href="/reseller-panel/" onClick={() => setMobileMenuOpen(false)} className="hover:text-[#D72C2C] transition-colors">Reseller Panel</a>
-              <a href="/blog/" onClick={() => setMobileMenuOpen(false)} className="hover:text-[#D72C2C] transition-colors">Blog</a>
               <a href="/contact/" onClick={() => setMobileMenuOpen(false)} className="hover:text-[#D72C2C] transition-colors">Contact Us</a>
             </nav>
             <div className="pt-6 mt-4 border-t border-zinc-100/50">
