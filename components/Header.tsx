@@ -33,7 +33,7 @@ export default function Header() {
           <a href="/subscription-plans/" className="hover:text-[#D72C2C] transition-colors">Subscription Plans</a>
           <a href="/uk-iptv-channels-list/" className="hover:text-[#D72C2C] transition-colors">Channels List</a>
           <a href="/reseller-panel/" className="hover:text-[#D72C2C] transition-colors">Reseller Panel</a>
-          <a href="/contact/" className="hover:text-[#D72C2C] transition-colors">Contact Us</a>
+          <a href="/blog/" className="hover:text-[#D72C2C] transition-colors">Blog</a>
         </nav>
 
         {/* Action Button */}
@@ -41,10 +41,10 @@ export default function Header() {
           <motion.a
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
-            href="/subscription-plans/"
+            href="/contact/"
             className="flex h-11 items-center justify-center rounded-[4px] bg-[#D72C2C] px-6 text-sm font-bold text-white shadow-sm hover:bg-[#b91f1f] transition-colors"
           >
-            Get Started
+            Contact Us
           </motion.a>
         </div>
 
@@ -72,11 +72,11 @@ export default function Header() {
               <a href="/subscription-plans/" onClick={() => setMobileMenuOpen(false)} className="hover:text-[#D72C2C] transition-colors">Subscription Plans</a>
               <a href="/uk-iptv-channels-list/" onClick={() => setMobileMenuOpen(false)} className="hover:text-[#D72C2C] transition-colors">Channels List</a>
               <a href="/reseller-panel/" onClick={() => setMobileMenuOpen(false)} className="hover:text-[#D72C2C] transition-colors">Reseller Panel</a>
-              <a href="/contact/" onClick={() => setMobileMenuOpen(false)} className="hover:text-[#D72C2C] transition-colors">Contact Us</a>
+              <a href="/blog/" onClick={() => setMobileMenuOpen(false)} className="hover:text-[#D72C2C] transition-colors">Blog</a>
             </nav>
             <div className="pt-6 mt-4 border-t border-zinc-100/50">
-              <a href="/subscription-plans/" onClick={() => setMobileMenuOpen(false)} className="flex h-12 items-center justify-center rounded-lg bg-[#D72C2C] text-base font-bold text-white hover:bg-[#b91f1f] transition-colors">
-                Get Started
+              <a href="/contact/" onClick={() => setMobileMenuOpen(false)} className="flex h-12 items-center justify-center rounded-lg bg-[#D72C2C] text-base font-bold text-white hover:bg-[#b91f1f] transition-colors">
+                Contact Us
               </a>
             </div>
           </motion.div>
