@@ -11,6 +11,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/reseller-panel/",
     "/uk-iptv-channels-list/",
     "/blog/",
+    "/free-popular-iptv-sports-playlist-uk/",
+    "/best-premier-league-iptv-providers-uk/",
     "/contact/",
   ] as const;
 
