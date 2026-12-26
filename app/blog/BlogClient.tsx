@@ -54,9 +54,9 @@ export default function BlogClient() {
           </div>
         </section>
 
-        {/* Blog Cards Grid */}
-        <section className="mx-auto max-w-6xl px-5 sm:px-8 pb-20 sm:pb-28">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-7 sm:gap-8">
+        {/* Blog Cards Grid — 3 cards per row on desktop */}
+        <section className="mx-auto max-w-7xl px-5 sm:px-8 pb-20 sm:pb-28">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
             {blogPosts.map((post, index) => (
               <motion.article
                 key={post.slug}
@@ -75,32 +75,32 @@ export default function BlogClient() {
                     alt={post.imageAlt}
                     fill
                     className="object-contain transition-transform duration-300 group-hover:scale-[1.02]"
-                    sizes="(max-width: 768px) 100vw, 50vw"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   />
                 </a>
 
-                <div className="flex flex-1 flex-col p-6 sm:p-7">
-                  <div className="flex items-center justify-between gap-3 mb-3">
+                <div className="flex flex-1 flex-col p-5 sm:p-6">
+                  <div className="flex items-center justify-between gap-3 mb-2.5">
                     <span
-                      className="inline-flex items-center rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-wider"
+                      className="inline-flex items-center rounded-full px-2.5 py-0.5 text-[10.5px] font-bold uppercase tracking-wider"
                       style={{ backgroundColor: `${RED}12`, color: RED }}
                     >
                       {post.category}
                     </span>
-                    <span className="inline-flex items-center gap-1.5 text-[12px] font-medium text-zinc-500">
+                    <span className="inline-flex items-center gap-1.5 text-[11.5px] font-medium text-zinc-500">
                       <Clock className="h-3.5 w-3.5" />
                       {post.readTime}
                     </span>
                   </div>
 
                   <h2
-                    className="text-[19px] sm:text-[22px] font-extrabold leading-snug mb-3 group-hover:text-[#D72C2C] transition-colors"
+                    className="text-[17px] sm:text-[18px] font-extrabold leading-snug mb-2.5 group-hover:text-[#D72C2C] transition-colors"
                     style={{ color: NAVY }}
                   >
                     <a href={post.href}>{post.title}</a>
                   </h2>
 
-                  <p className="text-[#343341] text-[13.5px] sm:text-[14.5px] leading-relaxed mb-6 flex-1">
+                  <p className="text-[#343341] text-[13px] leading-relaxed mb-5 flex-1">
                     {post.excerpt}
                   </p>
 

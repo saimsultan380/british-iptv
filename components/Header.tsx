@@ -11,11 +11,11 @@ export default function Header() {
   return (
     <div className="fixed top-0 left-0 right-0 z-50 flex justify-center pt-4 sm:pt-6 px-6 sm:px-8">
       <header className="w-full max-w-7xl rounded-2xl sm:rounded-full bg-white/70 backdrop-blur-md shadow-[0_8px_32px_rgba(0,0,0,0.04)] border border-zinc-200/50 hover:border-zinc-300/80 transition-colors duration-300 overflow-hidden">
-        <div className="mx-auto flex h-16 sm:h-[84px] items-center justify-between px-5 sm:px-12">
+        <div className="mx-auto flex h-16 sm:h-[84px] items-center justify-between px-5 sm:px-8 gap-4">
           
           {/* Logo (Image only) */}
-          <div className="flex items-center">
-            <a href="/" className="relative block h-16 w-56 sm:h-20 sm:w-72 transition-transform hover:scale-[1.02]">
+          <div className="flex items-center md:flex-1">
+            <a href="/" className="relative block h-14 w-44 sm:h-16 sm:w-52 transition-transform hover:scale-[1.02]">
               <Image 
                 src="/logo.PNG" 
                 alt="IPTV UK Logo" 
@@ -26,8 +26,8 @@ export default function Header() {
             </a>
           </div>
 
-        {/* Desktop Menu */}
-        <nav className="hidden md:flex items-center gap-5 xl:gap-7 text-[14px] xl:text-[15px] font-semibold text-zinc-700 whitespace-nowrap">
+        {/* Desktop Menu (Centered) */}
+        <nav className="hidden md:flex items-center justify-center gap-5 xl:gap-7 text-[14px] xl:text-[15px] font-semibold text-zinc-700 whitespace-nowrap">
           <a href="/" className="hover:text-[#D72C2C] transition-colors">Home</a>
           <a href="/installation-guide/" className="hover:text-[#D72C2C] transition-colors">Installation Guide</a>
           <a href="/subscription-plans/" className="hover:text-[#D72C2C] transition-colors">Subscription Plans</a>
@@ -37,7 +37,7 @@ export default function Header() {
         </nav>
 
         {/* Action Button */}
-        <div className="hidden md:flex items-center">
+        <div className="hidden md:flex items-center justify-end md:flex-1">
           <motion.a
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
