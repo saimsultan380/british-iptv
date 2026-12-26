@@ -65,16 +65,16 @@ export default function BlogClient() {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="group flex flex-col rounded-2xl border border-zinc-200 bg-white overflow-hidden shadow-[0_4px_24px_rgba(11,30,92,0.05)] hover:shadow-[0_12px_36px_rgba(11,30,92,0.1)] transition-shadow"
               >
-                {/* Image container — object-contain so images never get cut */}
+                {/* Image container — 16:9 object-contain so images never get cut */}
                 <a
                   href={post.href}
-                  className="relative w-full aspect-[16/10] bg-zinc-50 border-b border-zinc-100 overflow-hidden flex items-center justify-center p-4"
+                  className="relative w-full aspect-video bg-zinc-50 border-b border-zinc-100 overflow-hidden flex items-center justify-center"
                 >
                   <Image
                     src={post.image}
                     alt={post.imageAlt}
                     fill
-                    className="object-contain p-3 transition-transform duration-300 group-hover:scale-[1.03]"
+                    className="object-contain transition-transform duration-300 group-hover:scale-[1.02]"
                     sizes="(max-width: 768px) 100vw, 50vw"
                   />
                 </a>

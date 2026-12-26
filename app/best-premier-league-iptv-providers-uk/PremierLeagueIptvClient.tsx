@@ -9,8 +9,7 @@ import Footer from "@/components/Footer";
 
 const NAVY = "#0B1E5C";
 const RED = "#D72C2C";
-const HERO_IMG =
-  "/IPTV Subscription UK – Premium Streaming for Live TV, Sports, Movies & Series.PNG";
+const HERO_IMG = "/Best-Premier-League-IPTV-Providers-UK-Brit-IPTV-Thumbnail.jpg";
 
 const faqs = [
   {

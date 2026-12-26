@@ -9,7 +9,7 @@ import Footer from "@/components/Footer";
 
 const NAVY = "#0B1E5C";
 const RED = "#D72C2C";
-const HERO_IMG = "/Best IPTV UK Features for Modern Viewers.PNG";
+const HERO_IMG = "/Free-Popular-IPTV-Playlist-Sports-Brit-IPTV-Thumbnail-1200x675.jpg";
 
 const faqs = [
   {

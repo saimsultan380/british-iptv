@@ -17,7 +17,7 @@ export const blogPosts: BlogPostMeta[] = [
     excerpt:
       "Explore free popular IPTV playlist sports options in the UK. Learn about EPL, cricket, rugby, Formula 1, M3U playlists, and legal UK IPTV sports streaming.",
     category: "Sports Streaming",
-    image: "/Best IPTV UK Features for Modern Viewers.PNG",
+    image: "/Free-Popular-IPTV-Playlist-Sports-Brit-IPTV-Thumbnail-1200x675.jpg",
     imageAlt: "Free Popular IPTV Playlist Sports UK",
     readTime: "8 min read",
   },
@@ -28,8 +28,7 @@ export const blogPosts: BlogPostMeta[] = [
     excerpt:
       "Compare the best Premier League IPTV providers in the UK. See Sky Sports, NOW and TNT Sports, EPL coverage, channels, plans, and streaming choices for UK fans.",
     category: "Premier League",
-    image:
-      "/IPTV Subscription UK – Premium Streaming for Live TV, Sports, Movies & Series.PNG",
+    image: "/Best-Premier-League-IPTV-Providers-UK-Brit-IPTV-Thumbnail.jpg",
     imageAlt: "Best Premier League IPTV Providers in the UK",
     readTime: "9 min read",
   },
