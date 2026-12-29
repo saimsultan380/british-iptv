@@ -13,6 +13,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/blog/",
     "/free-popular-iptv-sports-playlist-uk/",
     "/best-premier-league-iptv-providers-uk/",
+    "/iptv-down-or-iptv-not-working-uk/",
+    "/download-or-install-iptv-smarters-pro-on-firestick/",
     "/contact/",
   ] as const;
 

@@ -32,4 +32,26 @@ export const blogPosts: BlogPostMeta[] = [
     imageAlt: "Best Premier League IPTV Providers in the UK",
     readTime: "9 min read",
   },
+  {
+    slug: "iptv-down-or-iptv-not-working-uk",
+    href: "/iptv-down-or-iptv-not-working-uk/",
+    title: "Is IPTV Down or IPTV Not Working in the UK Today? Causes and Solutions",
+    excerpt:
+      "Is IPTV down or not working in the UK today? Check IPTV server status, identify streaming issues and fix buffering, login errors and channel loading problems.",
+    category: "Troubleshooting",
+    image: "/Reliable IPTV UK Streaming Performance.PNG",
+    imageAlt: "IPTV Down or IPTV Not Working in UK",
+    readTime: "8 min read",
+  },
+  {
+    slug: "download-or-install-iptv-smarters-pro-on-firestick",
+    href: "/download-or-install-iptv-smarters-pro-on-firestick/",
+    title: "How to Download and Install IPTV Smarters Pro on Firestick in the UK",
+    excerpt:
+      "Learn how to download and install IPTV Smarters Pro on Firestick in the UK. Follow our step-by-step IPTV setup guide on Firestick to watch live TV & movies.",
+    category: "Firestick Guide",
+    image: "/IPTV Installation Guide – Easy IPTV Setup for All Compatible Devices.PNG",
+    imageAlt: "How to Download & Install IPTV Smarters Pro on Firestick UK",
+    readTime: "9 min read",
+  },
 ];
