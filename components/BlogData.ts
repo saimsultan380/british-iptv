@@ -39,7 +39,7 @@ export const blogPosts: BlogPostMeta[] = [
     excerpt:
       "Is IPTV down or not working in the UK today? Check IPTV server status, identify streaming issues and fix buffering, login errors and channel loading problems.",
     category: "Troubleshooting",
-    image: "/Reliable IPTV UK Streaming Performance.PNG",
+    image: "/Is-IPTV-Down-Not-Working-UK-Brit-IPTV-Thumbnail.jpg",
     imageAlt: "IPTV Down or IPTV Not Working in UK",
     readTime: "8 min read",
   },
@@ -50,7 +50,7 @@ export const blogPosts: BlogPostMeta[] = [
     excerpt:
       "Learn how to download and install IPTV Smarters Pro on Firestick in the UK. Follow our step-by-step IPTV setup guide on Firestick to watch live TV & movies.",
     category: "Firestick Guide",
-    image: "/IPTV Installation Guide – Easy IPTV Setup for All Compatible Devices.PNG",
+    image: "/How-to-Install-IPTV-Smarters-Pro-Firestick-Brit-IPTV-Thumbnail.jpg",
     imageAlt: "How to Download & Install IPTV Smarters Pro on Firestick UK",
     readTime: "9 min read",
   },

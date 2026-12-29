@@ -9,7 +9,7 @@ import Footer from "@/components/Footer";
 
 const NAVY = "#0B1E5C";
 const RED = "#D72C2C";
-const HERO_IMG = "/Reliable IPTV UK Streaming Performance.PNG";
+const HERO_IMG = "/Is-IPTV-Down-Not-Working-UK-Brit-IPTV-Thumbnail.jpg";
 
 const faqs = [
   {

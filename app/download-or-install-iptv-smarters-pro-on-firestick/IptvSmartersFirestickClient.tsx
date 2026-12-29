@@ -10,7 +10,7 @@ import Footer from "@/components/Footer";
 const NAVY = "#0B1E5C";
 const RED = "#D72C2C";
 const HERO_IMG =
-  "/IPTV Installation Guide – Easy IPTV Setup for All Compatible Devices.PNG";
+  "/How-to-Install-IPTV-Smarters-Pro-Firestick-Brit-IPTV-Thumbnail.jpg";
 
 const faqs = [
   {
